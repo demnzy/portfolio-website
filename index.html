@@ -1,201 +1,56 @@
 <!DOCTYPE html>
-<html lang="en" prefix="og: https://ogp.me/ns#">
+<html lang="en">
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
-  <!-- ═══ PRIMARY SEO & META TAGS ═══ -->
-  <title>Oluwatobiloba Davies | Backend &amp; Systems Engineer · FastAPI, Python &amp; Data Pipelines</title>
-  <meta name="title" content="Oluwatobiloba Davies | Backend &amp; Systems Engineer · FastAPI, Python &amp; Data Pipelines"/>
-  <meta name="description" content="Portfolio of Oluwatobiloba Daniel Davies: Backend &amp; Systems Engineer specializing in high-throughput FastAPI backends, PostgreSQL, n8n workflow automation, and distributed systems."/>
-  <meta name="keywords" content="Oluwatobiloba Davies, Oluwatobiloba Daniel Davies, Demnzy, Backend Engineer, Systems Engineer, Data Engineer, FastAPI, Python Async, PostgreSQL, n8n Automation, Docker, React, TypeScript, BuildHub, Remote Software Engineer"/>
-  <meta name="author" content="Oluwatobiloba Daniel Davies"/>
-  <meta name="creator" content="Oluwatobiloba Davies"/>
-  <meta name="publisher" content="Oluwatobiloba Davies"/>
+  <title>Oluwatobiloba Davies</title>
+  <meta name="description" content="Oluwatobiloba Davies — Mechatronics Engineering undergraduate at FUT Minna working on embedded machine learning, acoustic and physiological sensing, scientific computing, and offline-first software systems."/>
+  <meta name="author" content="Oluwatobiloba Davies"/>
   <link rel="canonical" href="https://demnzy.github.io/portfolio-website/"/>
-
-  <!-- ═══ CRAWLER DIRECTIVES & SEARCH ENGINE BOT CONFIGURATION ═══ -->
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
-  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
-  <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
-
-  <!-- ═══ GEOGRAPHIC & REGIONAL SIGNALS ═══ -->
-  <meta name="geo.region" content="NG-NI"/>
-  <meta name="geo.placename" content="Minna, Niger State, Nigeria"/>
-  <meta name="geo.position" content="9.5836;6.5463"/>
-  <meta name="ICBM" content="9.5836, 6.5463"/>
-
-  <!-- ═══ THEME COLOR & BROWSER INTERFACE ═══ -->
-  <meta name="theme-color" content="#090a0f"/>
-  <meta name="color-scheme" content="dark"/>
-  <meta name="application-name" content="Oluwatobiloba Davies Portfolio"/>
-  <meta name="apple-mobile-web-app-title" content="Oluwatobiloba Davies"/>
-  <meta name="apple-mobile-web-app-capable" content="yes"/>
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
-
-  <!-- ═══ FAVICONS & DEVICE TOUCH ICONS ═══ -->
   <link rel="icon" type="image/svg+xml" href="./favicon.svg"/>
-  <link rel="alternate icon" href="./favicon.svg"/>
-  <link rel="apple-touch-icon" href="./favicon.svg"/>
+  <meta name="theme-color" content="#FAF9F6"/>
 
-  <!-- ═══ OPEN GRAPH / SOCIAL MEDIA (FACEBOOK, LINKEDIN, WHATSAPP, DISCORD) ═══ -->
+  <!-- Open Graph -->
   <meta property="og:type" content="profile"/>
-  <meta property="og:locale" content="en_US"/>
-  <meta property="og:site_name" content="Oluwatobiloba Davies | Software Engineering Portfolio"/>
   <meta property="og:url" content="https://demnzy.github.io/portfolio-website/"/>
-  <meta property="og:title" content="Oluwatobiloba Davies | Backend &amp; Systems Engineer"/>
-  <meta property="og:description" content="Backend &amp; Systems Engineer specializing in high-throughput FastAPI backends, PostgreSQL, n8n workflow automation, and distributed systems."/>
-  <meta property="og:image" content="./avatar_preview.jpg"/>
-  <meta property="og:image:secure_url" content="./avatar_preview.jpg"/>
-  <meta property="og:image:type" content="image/jpeg"/>
-  <meta property="og:image:width" content="800"/>
-  <meta property="og:image:height" content="800"/>
-  <meta property="og:image:alt" content="Portrait of Oluwatobiloba Daniel Davies"/>
-  <meta property="profile:first_name" content="Oluwatobiloba"/>
-  <meta property="profile:last_name" content="Davies"/>
-  <meta property="profile:username" content="demnzy"/>
+  <meta property="og:title" content="Oluwatobiloba Davies"/>
+  <meta property="og:description" content="Mechatronics Engineering undergraduate at FUT Minna working on embedded ML, intelligent sensing, scientific computing, and resilient software systems."/>
+  <meta property="og:image" content="https://demnzy.github.io/portfolio-website/avatar_preview.jpg"/>
+  <meta property="og:image:alt" content="Portrait of Oluwatobiloba Davies"/>
 
-  <!-- ═══ TWITTER CARD (LARGE PREVIEW BANNER) ═══ -->
+  <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:url" content="https://demnzy.github.io/portfolio-website/"/>
-  <meta name="twitter:title" content="Oluwatobiloba Davies | Backend &amp; Systems Engineer"/>
-  <meta name="twitter:description" content="Backend &amp; Systems Engineer specializing in high-throughput FastAPI backends, PostgreSQL, and autonomous n8n workflows."/>
-  <meta name="twitter:image" content="./avatar_preview.jpg"/>
-  <meta name="twitter:image:alt" content="Oluwatobiloba Daniel Davies Portrait"/>
+  <meta name="twitter:title" content="Oluwatobiloba Davies"/>
+  <meta name="twitter:description" content="Mechatronics Engineering undergraduate at FUT Minna working on embedded ML, intelligent sensing, scientific computing, and resilient software systems."/>
+  <meta name="twitter:image" content="https://demnzy.github.io/portfolio-website/avatar_preview.jpg"/>
 
-  <!-- ═══ STRUCTURED DATA: SCHEMA.ORG JSON-LD (KNOWLEDGE GRAPH & RICH SNIPPETS) ═══ -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "ProfilePage",
-        "@id": "https://demnzy.github.io/portfolio-website/#webpage",
-        "url": "https://demnzy.github.io/portfolio-website/",
-        "name": "Oluwatobiloba Davies | Backend & Systems Engineer",
-        "description": "Portfolio of Oluwatobiloba Daniel Davies: Backend & Systems Engineer specializing in high-throughput FastAPI backends, PostgreSQL, n8n workflow automation, and distributed systems.",
-        "isPartOf": {
-          "@type": "WebSite",
-          "@id": "https://demnzy.github.io/portfolio-website/#website",
-          "url": "https://demnzy.github.io/portfolio-website/",
-          "name": "Oluwatobiloba Davies Portfolio",
-          "inLanguage": "en-US"
-        },
-        "about": {
-          "@id": "https://demnzy.github.io/portfolio-website/#person"
-        },
-        "mainEntity": {
-          "@id": "https://demnzy.github.io/portfolio-website/#person"
-        }
-      },
-      {
-        "@type": "Person",
-        "@id": "https://demnzy.github.io/portfolio-website/#person",
-        "name": "Oluwatobiloba Daniel Davies",
-        "alternateName": [
-          "Oluwatobiloba Davies",
-          "Demnzy",
-          "Davies Tobi"
-        ],
-        "givenName": "Oluwatobiloba",
-        "familyName": "Davies",
-        "url": "https://demnzy.github.io/portfolio-website/",
-        "image": "./avatar_preview.jpg",
-        "email": "mailto:daviestobi3@gmail.com",
-        "jobTitle": [
-          "Backend Engineer",
-          "Systems Engineer",
-          "Data Engineer"
-        ],
-        "description": "Backend & Systems Engineer specializing in high-throughput FastAPI backends, PostgreSQL, autonomous n8n workflows, and teaching students through BuildHub.",
-        "worksFor": [
-          {
-            "@type": "Organization",
-            "name": "BuildHub",
-            "url": "https://www.youtube.com/@buildhubbers"
-          }
-        ],
-        "sameAs": [
-          "https://github.com/demnzy",
-          "https://linkedin.com/in/oluwatobiloba-davies",
-          "https://www.youtube.com/@buildhubbers"
-        ],
-        "knowsAbout": [
-          "FastAPI",
-          "Python",
-          "n8n Workflow Automation",
-          "PostgreSQL",
-          "Data Engineering",
-          "Asynchronous Programming",
-          "Microservices",
-          "Docker",
-          "React",
-          "TypeScript"
-        ]
-      },
-      {
-        "@type": "ItemList",
-        "@id": "https://demnzy.github.io/portfolio-website/#projects-list",
-        "name": "Featured Engineering Projects",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "item": {
-              "@type": "SoftwareApplication",
-              "name": "Nu Age LMS",
-              "applicationCategory": "EducationalApplication",
-              "operatingSystem": "Web",
-              "url": "https://nu-age.com.ng",
-              "description": "Offline-first learning app with courses, flashcards and timed mock tests; client-side SQLite syncs differentially to a FastAPI/PostgreSQL backend. 260+ registered students.",
-              "creator": {
-                "@id": "https://demnzy.github.io/portfolio-website/#person"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "item": {
-              "@type": "SoftwareApplication",
-              "name": "KRE8 Creator Studio",
-              "applicationCategory": "MultimediaApplication",
-              "operatingSystem": "Web",
-              "url": "https://kre8.com.ng",
-              "description": "Creator workspace with topic synthesis, script generation, shot lists, a browser teleprompter and a Bring-Your-Own-Key multi-LLM gateway (FastAPI, PostgreSQL, Svelte).",
-              "creator": {
-                "@id": "https://demnzy.github.io/portfolio-website/#person"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "item": {
-              "@type": "SoftwareApplication",
-              "name": "SucceedQuiz",
-              "applicationCategory": "EducationalApplication",
-              "operatingSystem": "Web",
-              "url": "https://succeedquiz.com",
-              "description": "Interactive, adaptive examination test preparation system with low-latency question serving and real-time score analytics.",
-              "creator": {
-                "@id": "https://demnzy.github.io/portfolio-website/#person"
-              }
-            }
-          }
-        ]
-      }
+    "@type": "Person",
+    "name": "Oluwatobiloba Davies",
+    "alternateName": "Demnzy",
+    "url": "https://demnzy.github.io/portfolio-website/",
+    "image": "https://demnzy.github.io/portfolio-website/avatar_preview.jpg",
+    "email": "mailto:daviestobi3@gmail.com",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Federal University of Technology, Minna"
+    },
+    "sameAs": [
+      "https://github.com/demnzy",
+      "https://linkedin.com/in/oluwatobiloba-davies",
+      "https://www.youtube.com/@buildhubbers"
     ]
   }
   </script>
 
-  <!-- Fonts: Syne (Display) + Instrument Serif (Editorial Accent) + DM Sans (Body) + Space Mono (Code/Telemetry) -->
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet"/>
 
   <style>
-    /* ── BASE & PALETTE (DEEP BLUE & METALLIC GOLD) ── */
     *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
@@ -203,2419 +58,625 @@
     }
 
     :root {
-      /* Refined Obsidian / Slate Hierarchy (Quiet, High-End, Non-AI) */
-      --bg-void: #090a0f;
-      --bg-dark: #0f1117;
-      --bg-card: rgba(18, 21, 29, 0.72);
-      --bg-card-hover: rgba(25, 29, 40, 0.9);
-      --bg-elevated: #151822;
-      --bg-glass: rgba(9, 10, 15, 0.85);
-
-      /* Warm Amber / Refined Bronze Accent */
-      --gold: #d4a359;
-      --gold-light: #e8c68c;
-      --gold-bright: #f4dcb0;
-      --gold-dark: #a17736;
-      --gold-border: rgba(255, 255, 255, 0.08);
-      --gold-border-hover: rgba(212, 163, 89, 0.35);
-      --gold-glow: rgba(212, 163, 89, 0.05);
-      --gold-gradient: linear-gradient(135deg, #e8c68c 0%, #d4a359 100%);
-
-      /* Typography: Clean, High-Contrast Neutrals */
-      --text: #f8fafc;
-      --text-muted: #94a3b8;
-      --text-dim: #64748b;
-
-      /* Structural Elements */
-      --border-subtle: rgba(255, 255, 255, 0.07);
-      --radius-sm: 6px;
-      --radius-md: 12px;
-      --radius-lg: 18px;
-      --radius-full: 9999px;
-
-      --font-display: 'Syne', -apple-system, sans-serif;
-      --font-serif: 'Instrument Serif', Georgia, serif;
-      --font-body: 'DM Sans', -apple-system, sans-serif;
-      --font-mono: 'Space Mono', monospace;
-
-      --transition-smooth: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .font-serif {
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-weight: 400;
-      letter-spacing: 0.01em;
+      --bg: #FAF9F6;
+      --surface: #F3F1EC;
+      --ink: #171717;
+      --ink-secondary: #4A4A4A;
+      --ink-muted: #737373;
+      --rule: #E4E1DA;
+      --accent: #1B449C;
+      --accent-hover: #0E2F7A;
+      --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     }
 
     html {
       scroll-behavior: smooth;
       font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
     }
 
     body {
-      background-color: var(--bg-void);
-      color: var(--text);
-      font-family: var(--font-body);
-      font-weight: 400;
-      line-height: 1.7;
-      overflow-x: hidden;
-      position: relative;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+      line-height: 1.68;
     }
 
     ::selection {
-      background: var(--gold);
-      color: #090a0f;
+      background: #DCE6FB;
+      color: var(--ink);
     }
 
     a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    /* ── AMBIENT CANVAS & DEPTH ── */
-    #canvasBg {
-      position: fixed;
-      inset: 0;
-      width: 100vw;
-      height: 100vh;
-      pointer-events: none;
-      z-index: 0;
-      opacity: 0.18;
-    }
-
-    .ambient-glow {
-      position: fixed;
-      inset: 0;
-      background: 
-        radial-gradient(circle at 15% 15%, rgba(212, 163, 89, 0.03) 0%, transparent 45%),
-        radial-gradient(circle at 85% 70%, rgba(30, 41, 59, 0.2) 0%, transparent 55%);
-      pointer-events: none;
-      z-index: 1;
-    }
-
-    .site-wrapper {
-      position: relative;
-      z-index: 2;
-    }
-
-    .container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 32px;
-    }
-
-    /* ── HEADER / NAVIGATION ── */
-    header.site-header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: var(--bg-glass);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid var(--border-subtle);
-      transition: var(--transition-smooth);
-    }
-
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 64px;
-    }
-
-    .brand-link {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-family: var(--font-display);
-      font-size: 1rem;
-      font-weight: 700;
-      color: #ffffff;
-      letter-spacing: -0.01em;
-    }
-
-    .brand-orb {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--gold);
-      box-shadow: none;
-    }
-
-    /* Pulse dot */
-    .pulse-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: #10b981;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 32px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      font-size: 0.88rem;
-      font-weight: 500;
-      color: var(--text-muted);
-      transition: var(--transition-smooth);
-      position: relative;
-    }
-
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: #ffffff;
-    }
-
-    .nav-links a.active::after {
-      content: '';
-      position: absolute;
-      bottom: -6px;
-      left: 0;
-      width: 100%;
-      height: 2px;
-      background: var(--gold);
-      border-radius: 2px;
-    }
-
-    .btn-nav-terminal {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      font-weight: 500;
-      color: var(--text-dim);
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border-subtle);
-      padding: 5px 12px;
-      border-radius: var(--radius-sm);
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: var(--transition-smooth);
-    }
-
-    .btn-nav-terminal:hover {
-      background: rgba(255, 255, 255, 0.08);
-      color: var(--gold-light);
-      border-color: var(--gold-border-hover);
-    }
-
-    .btn-nav-cta {
-      background: var(--gold);
-      color: #090a0f;
-      font-size: 0.84rem;
-      font-weight: 600;
-      padding: 7px 16px;
-      border-radius: var(--radius-sm);
-      transition: var(--transition-smooth);
-    }
-
-    .btn-nav-cta:hover {
-      background: var(--gold-light);
-      transform: translateY(-1px);
-    }
-
-    .mobile-menu-btn {
-      display: none;
-      background: none;
-      border: none;
-      color: #ffffff;
-      cursor: pointer;
-      padding: 6px;
-    }
-
-    /* ── HERO SECTION ── */
-    .hero-section {
-      padding: 80px 0 72px;
-      position: relative;
-    }
-
-    .hero-header-lockup {
-      display: flex;
-      align-items: center;
-      gap: 36px;
-      margin-bottom: 26px;
-      flex-wrap: wrap;
-    }
-
-    .hero-title {
-      font-family: var(--font-display);
-      font-size: clamp(2.4rem, 4.4vw, 3.8rem);
-      font-weight: 700;
-      line-height: 1.25;
-      color: #ffffff;
-      letter-spacing: -0.02em;
-      margin-bottom: 0;
-    }
-
-    .gold-shimmer {
-      color: var(--gold-light);
-      display: inline;
-    }
-
-    .hero-bio {
-      font-size: 1.12rem;
-      line-height: 1.85;
-      color: var(--text-muted);
-      margin-bottom: 32px;
-      max-width: 860px;
-    }
-
-    .hero-bio strong {
-      color: #ffffff;
-      font-weight: 600;
-    }
-
-
-    .hero-skill-link {
-      color: #ffffff;
-      font-weight: 500;
+      color: var(--accent);
       text-decoration: underline;
-      text-decoration-color: rgba(212, 163, 89, 0.45);
-      text-underline-offset: 4px;
-      transition: all 0.2s ease;
-      display: inline-block;
-      padding: 0 2px;
+      text-decoration-color: rgba(27, 68, 156, 0.3);
+      text-underline-offset: 3px;
+      transition: color 0.15s ease, text-decoration-color 0.15s ease;
     }
 
-    .hero-skill-link:hover {
-      color: var(--gold-light);
-      text-decoration-color: var(--gold);
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration-color: var(--accent-hover);
     }
 
-    .hero-actions {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 24px;
     }
 
-    .btn-gold {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 12px 24px;
-      background: var(--gold);
-      color: #090a0f;
-      font-weight: 600;
-      font-size: 0.9rem;
-      border-radius: var(--radius-sm);
-      transition: var(--transition-smooth);
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    /* ── Header ── */
+    header {
+      border-bottom: 1px solid var(--rule);
+      padding: 20px 0;
     }
 
-    .btn-gold:hover {
-      background: var(--gold-light);
-      transform: translateY(-1px);
-      box-shadow: 0 4px 16px rgba(212, 163, 89, 0.25);
-    }
-
-    .btn-navy {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 12px 20px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border-subtle);
-      color: #f8fafc;
-      font-weight: 500;
-      font-size: 0.9rem;
-      border-radius: var(--radius-sm);
-      backdrop-filter: blur(10px);
-      transition: var(--transition-smooth);
-      cursor: pointer;
-    }
-
-    .btn-navy:hover {
-      background: rgba(255, 255, 255, 0.08);
-      border-color: rgba(255, 255, 255, 0.2);
-      color: #ffffff;
-      transform: translateY(-1px);
-    }
-
-    /* ── PROFILE PORTRAIT ── */
-    .orbital-portrait-stage {
-      position: relative;
-      width: 145px;
-      height: 145px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .orbit-ring,
-    .orbit-ring-inner,
-    .orbit-satellite {
-      display: none;
-    }
-
-    .portrait-portal {
-      width: 140px;
-      height: 140px;
-      border-radius: 50%;
-      overflow: hidden;
-      border: 2px solid var(--border-subtle);
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
-      background: var(--bg-elevated);
-      position: relative;
-      z-index: 2;
-      transition: var(--transition-smooth);
-    }
-
-    .portrait-portal:hover {
-      border-color: var(--gold-border-hover);
-    }
-
-    .portrait-portal img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 30%;
-      display: block;
-      transition: var(--transition-smooth);
-    }
-
-    .orbital-portrait-stage:hover .portrait-portal img {
-      transform: scale(1.05);
-    }
-
-    .cred-pill-sub {
-      font-size: 0.74rem;
-      color: var(--text-muted);
-    }
-
-    /* ── SECTION HEADER ── */
-    .section-head {
-      margin-bottom: 36px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--border-subtle);
+    .nav-bar {
       display: flex;
       align-items: baseline;
       justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .section-title {
-      font-family: var(--font-display);
-      font-size: clamp(1.8rem, 3vw, 2.5rem);
-      font-weight: 700;
-      color: #ffffff;
-      letter-spacing: -0.02em;
-    }
-
-    .section-note {
-      font-size: 0.95rem;
-      color: var(--text-dim);
-    }
-
-    /* ── SPOTLIGHT CARD EFFECT ── */
-    .spotlight-card {
-      position: relative;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      transition: var(--transition-smooth);
-    }
-
-    .spotlight-card::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(500px circle at var(--mouse-x, -500px) var(--mouse-y, -500px), rgba(212, 163, 89, 0.04), transparent 40%);
-      pointer-events: none;
-      opacity: 0;
-      transition: opacity 0.3s;
-    }
-
-    .spotlight-card:hover::after {
-      opacity: 1;
-    }
-
-    .spotlight-card:hover {
-      border-color: var(--gold-border-hover);
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
-    }
-
-    /* ── 3 SELECTED PROJECTS WITH INTERACTIVE LIVE SIMULATOR ── */
-    .projects-container {
-      display: flex;
-      flex-direction: column;
-      gap: 52px;
-    }
-
-    .project-card {
-      padding: 34px;
-      display: grid;
-      grid-template-columns: 1fr 1.15fr;
-      gap: 36px;
-      align-items: center;
-      backdrop-filter: blur(16px);
-    }
-
-    .project-card.reversed {
-      grid-template-columns: 1.15fr 1fr;
-    }
-
-    .project-info {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .project-pill-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .pill-active-users {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(16, 185, 129, 0.08);
-      border: 1px solid rgba(16, 185, 129, 0.25);
-      color: #34d399;
-      padding: 4px 12px;
-      border-radius: var(--radius-full);
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      font-weight: 500;
-    }
-
-    .pill-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(212, 163, 89, 0.08);
-      border: 1px solid rgba(212, 163, 89, 0.22);
-      color: var(--gold-light);
-      padding: 4px 12px;
-      border-radius: var(--radius-full);
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      font-weight: 500;
-    }
-
-    .project-title {
-      font-family: var(--font-display);
-      font-size: clamp(1.5rem, 2.2vw, 1.95rem);
-      font-weight: 700;
-      color: #ffffff;
-      line-height: 1.25;
-    }
-
-    .project-summary {
-      font-size: 1.02rem;
-      line-height: 1.75;
-      color: var(--text-muted);
-    }
-
-    .project-summary strong {
-      color: #ffffff;
-      font-weight: 600;
-    }
-
-    .tech-pill-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .tech-pill {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border-subtle);
-      padding: 4px 10px;
-      border-radius: var(--radius-sm);
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      color: var(--text-muted);
-    }
-
-    .project-links-bar {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      padding-top: 14px;
-      border-top: 1px solid var(--border-subtle);
-      flex-wrap: wrap;
-    }
-
-    .link-live {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--gold-light);
-      transition: var(--transition-smooth);
-    }
-
-    .link-live:hover {
-      color: #ffffff;
-      text-decoration: underline;
-    }
-
-    /* ── INTERACTIVE LIVE EMBED SIMULATOR ── */
-    .live-embed-window {
-      background: #0b0d13;
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
-      display: flex;
-      flex-direction: column;
-      width: 100%;
-    }
-
-    .window-header {
-      background: #11141c;
-      padding: 10px 14px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid var(--border-subtle);
-      gap: 10px;
-    }
-
-    .window-traffic-lights {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .light-dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-    }
-
-    .light-dot.r { background: #ff5f56; }
-    .light-dot.y { background: #ffbd2e; }
-    .light-dot.g { background: #27c93f; }
-
-    .window-url-bar {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      background: rgba(0, 0, 0, 0.4);
-      padding: 4px 12px;
-      border-radius: var(--radius-sm);
-      border: 1px solid rgba(255, 255, 255, 0.05);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex: 1;
-      max-width: 280px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .window-open-btn {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      font-weight: 600;
-      color: var(--gold-light);
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      transition: var(--transition-smooth);
-      padding: 3px 8px;
-      border-radius: var(--radius-sm);
-      border: 1px solid transparent;
-    }
-
-    .window-open-btn:hover {
-      color: #ffffff;
-      border-color: var(--gold-border-hover);
-      background: rgba(212, 163, 89, 0.08);
-    }
-
-    /* Interactive Viewport Controls */
-    .viewport-controls {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .view-btn {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-muted);
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      padding: 3px 8px;
-      border-radius: 4px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      transition: var(--transition-smooth);
-    }
-
-    .view-btn:hover {
-      background: rgba(255, 255, 255, 0.08);
-      color: #ffffff;
-      border-color: var(--gold-border-hover);
-    }
-
-    .view-btn.active {
-      background: rgba(212, 163, 89, 0.18);
-      color: var(--gold-light);
-      border-color: var(--gold);
-      font-weight: 600;
-    }
-
-    .iframe-stage {
-      position: relative;
-      height: 350px;
-      width: 100%;
-      background: #02050c;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-      overflow: hidden;
-    }
-
-    .iframe-stage iframe {
-      width: 100%;
-      height: 100%;
-      border: none;
-      background: #02050c;
-      transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    /* Mobile Phone Viewport Simulation */
-    .iframe-stage.mobile-view {
-      padding: 16px 0;
-      background: #050a18;
-    }
-
-    .iframe-stage.mobile-view iframe {
-      width: 360px;
-      height: 100%;
-      border: 1px solid var(--border-subtle);
-      border-radius: 20px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
-    }
-
-    /* ── BUILDHUB SPOTLIGHT ── */
-    .buildhub-banner {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      padding: 40px;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
-      backdrop-filter: blur(20px);
-    }
-
-    .buildhub-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-      align-items: center;
-    }
-
-    .buildhub-headline {
-      font-family: var(--font-display);
-      font-size: clamp(1.8rem, 2.6vw, 2.4rem);
-      font-weight: 700;
-      color: #ffffff;
-      line-height: 1.25;
-      margin-bottom: 18px;
-    }
-
-    .buildhub-p {
-      font-size: 1.02rem;
-      line-height: 1.8;
-      color: var(--text-muted);
-      margin-bottom: 16px;
-    }
-
-    .buildhub-p strong {
-      color: #ffffff;
-    }
-
-    .buildhub-pillars-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .pillar-card {
-      background: rgba(255, 255, 255, 0.02);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-sm);
-      padding: 18px 22px;
-      transition: var(--transition-smooth);
-    }
-
-    .pillar-card:hover {
-      border-color: var(--gold-border-hover);
-      background: rgba(255, 255, 255, 0.04);
-      transform: translateX(3px);
-    }
-
-    .pillar-head {
-      font-family: var(--font-display);
-      font-size: 1.02rem;
-      font-weight: 700;
-      color: var(--gold-light);
-      margin-bottom: 6px;
-    }
-
-    .pillar-text {
-      font-size: 0.92rem;
-      color: var(--text-muted);
-      line-height: 1.6;
-    }
-
-    /* ── EXPERIENCE FILTER TABS ── */
-    .filter-tabs-bar {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 30px;
-    }
-
-    .filter-tab {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-muted);
-      padding: 8px 18px;
-      border-radius: var(--radius-full);
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: var(--transition-smooth);
-    }
-
-    .filter-tab:hover {
-      border-color: var(--gold-border-hover);
-      color: #ffffff;
-    }
-
-    .filter-tab.active {
-      background: rgba(212, 163, 89, 0.15);
-      color: var(--gold-light);
-      border-color: var(--gold);
-      font-weight: 600;
-      box-shadow: none;
-    }
-
-    /* ── EXPERIENCE CARDS ── */
-    .experience-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 22px;
-    }
-
-    .exp-card {
-      background: var(--bg-card);
-      border: 1px solid var(--gold-border);
-      border-radius: var(--radius-md);
-      padding: 28px 32px;
-      display: grid;
-      grid-template-columns: 260px 1fr;
-      gap: 32px;
-      transition: var(--transition-smooth);
-      position: relative;
-    }
-
-    .exp-card.hidden {
-      display: none;
-    }
-
-    .exp-card:hover {
-      background: var(--bg-card-hover);
-      border-color: var(--gold-border-hover);
-      transform: translateY(-2px);
-    }
-
-    .exp-period {
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--gold-light);
-      margin-bottom: 6px;
-    }
-
-    .exp-company {
-      font-family: var(--font-display);
-      font-size: 1.22rem;
-      font-weight: 700;
-      color: #ffffff;
-      margin-bottom: 4px;
-    }
-
-    .exp-geo {
-      font-size: 0.85rem;
-      color: var(--text-dim);
-    }
-
-    .exp-role {
-      font-family: var(--font-display);
-      font-size: 1.05rem;
-      font-weight: 600;
-      color: var(--gold-light);
-      margin-bottom: 12px;
-    }
-
-    .exp-narrative {
-      font-size: 0.98rem;
-      line-height: 1.75;
-      color: var(--text-muted);
-      margin-bottom: 12px;
-    }
-
-    .exp-narrative strong {
-      color: #ffffff;
-    }
-
-    .exp-bullets {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .exp-bullets li {
-      font-size: 0.94rem;
-      line-height: 1.65;
-      color: var(--text-muted);
-      position: relative;
-      padding-left: 20px;
-    }
-
-    .exp-bullets li::before {
-      content: '›';
-      position: absolute;
-      left: 0;
-      top: -1px;
-      color: var(--gold);
-      font-size: 1.1rem;
-      font-weight: 700;
-    }
-
-    .exp-bullets li strong {
-      color: #ffffff;
-    }
-
-    /* ── SKILLS SECTION ── */
-    .skills-quad {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
       gap: 20px;
+      flex-wrap: wrap;
     }
 
-    .skill-card {
-      background: var(--bg-card);
-      border: 1px solid var(--gold-border);
-      border-radius: var(--radius-md);
-      padding: 24px 20px;
-      transition: var(--transition-smooth);
-    }
-
-    .skill-card:hover {
-      border-color: var(--gold-border-hover);
-      background: var(--bg-card-hover);
-      transform: translateY(-2px);
-    }
-
-    .skill-card-head {
-      font-family: var(--font-display);
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: #ffffff;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border-subtle);
-      margin-bottom: 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .skill-items {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .skill-items li {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .skill-items li::before {
-      content: '•';
-      color: var(--gold);
-    }
-
-    /* ── CREDENTIALS SECTION ── */
-    .creds-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 28px;
-    }
-
-    .cred-panel {
-      background: var(--bg-card);
-      border: 1px solid var(--gold-border);
-      border-radius: var(--radius-md);
-      padding: 30px;
-    }
-
-    .panel-head {
-      font-family: var(--font-display);
+    .site-name {
+      font-family: var(--font-serif);
       font-size: 1.15rem;
-      font-weight: 700;
-      color: #ffffff;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border-subtle);
-      margin-bottom: 20px;
+      font-weight: 500;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+
+    .site-name:hover {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    nav {
       display: flex;
       align-items: center;
-      justify-content: space-between;
+      gap: 22px;
+      flex-wrap: wrap;
     }
 
-
-    .honors-column {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
+    nav a {
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+      text-decoration: none;
     }
 
-    .honor-row {
-      padding: 12px 14px;
-      background: rgba(255, 255, 255, 0.02);
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border-subtle);
-    }
-
-    .honor-title {
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: #ffffff;
-      margin-bottom: 2px;
-    }
-
-    .honor-issuer {
-      font-size: 0.8rem;
-      color: var(--text-dim);
-    }
-
-    .verify-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      font-weight: 600;
-      color: var(--gold-light);
-      margin-top: 4px;
+    nav a:hover {
+      color: var(--ink);
       text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* ── Hero / Bio ── */
+    .hero {
+      padding: 56px 0 44px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 168px;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4vw, 2.55rem);
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .hero-sub {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      color: var(--ink-secondary);
+      margin-bottom: 14px;
+    }
+
+    .hero p:last-of-type {
+      margin-bottom: 22px;
+    }
+
+    .portrait {
+      width: 168px;
+      height: 168px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--rule);
+      background: #0E2F7A;
+      margin-top: 4px;
+    }
+
+    .portrait img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      display: block;
+    }
+
+    .hero-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 0.9rem;
+    }
+
+    .copy-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      font: inherit;
+      color: var(--accent);
+      cursor: pointer;
+      text-decoration: underline;
+      text-decoration-color: rgba(27, 68, 156, 0.3);
       text-underline-offset: 3px;
     }
 
-    .verify-link:hover {
-      color: #ffffff;
+    .copy-btn:hover {
+      color: var(--accent-hover);
+      text-decoration-color: var(--accent-hover);
     }
 
-    .cert-list {
-      list-style: none;
+    /* ── Sections ── */
+    section {
+      padding: 40px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 500;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+      margin-bottom: 24px;
+    }
+
+    /* ── Entry Rows (Research, Projects, Experience, Honors) ── */
+    .entry-list {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 26px;
     }
 
-    .cert-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 9px 12px;
-      background: rgba(255, 255, 255, 0.02);
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border-subtle);
+    .entry {
+      display: grid;
+      grid-template-columns: 126px 1fr;
+      gap: 6px 24px;
+      align-items: baseline;
+    }
+
+    .entry-date {
+      font-size: 0.83rem;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .entry-title {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+
+    .entry-meta {
       font-size: 0.86rem;
-      color: #ffffff;
+      color: var(--ink-muted);
+      font-weight: 400;
     }
 
-    .cert-org {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      color: var(--text-dim);
-      background: #090a0f;
-      padding: 2px 8px;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--border-subtle);
+    .entry-links {
+      font-size: 0.86rem;
+      font-weight: 400;
+      margin-left: 4px;
     }
 
-    .btn-cert-verify {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 600;
-      color: #090a0f;
-      background: var(--gold);
-      padding: 2px 8px;
-      border-radius: var(--radius-sm);
-      transition: var(--transition-smooth);
+    .entry-body {
+      margin-top: 5px;
+      color: var(--ink-secondary);
+      font-size: 0.93rem;
+      line-height: 1.65;
     }
 
-    .btn-cert-verify:hover {
-      background: var(--gold-light);
-      transform: translateY(-1px);
+    .entry-body strong {
+      color: var(--ink);
+      font-weight: 500;
     }
 
-    /* ── CONTACT BANNER ── */
-    .contact-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-lg);
-      padding: 56px 44px;
-      margin: 70px 0 44px;
-      position: relative;
-      overflow: hidden;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
-      backdrop-filter: blur(20px);
+    .compact-list {
+      gap: 16px;
     }
 
-    .contact-title {
-      font-family: var(--font-display);
-      font-size: clamp(2.2rem, 3.8vw, 3.2rem);
-      font-weight: 700;
-      line-height: 1.15;
-      color: #ffffff;
-      margin-bottom: 18px;
+    /* ── Footer ── */
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 28px 0 48px;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
     }
 
-    .contact-body {
-      font-size: 1.1rem;
-      line-height: 1.8;
-      color: var(--text-muted);
-      max-width: 640px;
-      margin-bottom: 32px;
-    }
-
-    .contact-action-bar {
+    .footer-row {
       display: flex;
+      justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+    }
+
+    .footer-links {
+      display: flex;
       gap: 16px;
       flex-wrap: wrap;
     }
 
-    .email-box {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      background: rgba(0, 0, 0, 0.4);
-      border: 1px solid var(--border-subtle);
-      padding: 10px 18px;
-      border-radius: var(--radius-sm);
-      font-family: var(--font-mono);
-      font-size: 0.92rem;
-      color: var(--gold-light);
+    .footer-links a {
+      color: var(--ink-secondary);
+      text-decoration: none;
     }
 
-    .btn-copy {
-      background: var(--gold);
-      color: #090a0f;
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 6px 12px;
-      border: none;
-      border-radius: 4px;
-      cursor: pointer;
-      transition: var(--transition-smooth);
-    }
-
-    .btn-copy:hover {
-      background: var(--gold-light);
-      transform: translateY(-1px);
-    }
-
-    /* ── DEVELOPER TERMINAL DRAWER ── */
-    #terminalDrawer {
-      position: fixed;
-      bottom: 24px;
-      right: 24px;
-      width: 440px;
-      max-width: calc(100vw - 48px);
-      background: #0d0f16;
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85), 0 0 25px var(--gold-glow);
-      z-index: 1000;
-      display: none;
-      flex-direction: column;
-      overflow: hidden;
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-    }
-
-    #terminalDrawer.open {
-      display: flex;
-      animation: pop-up 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    @keyframes pop-up {
-      from { transform: translateY(20px) scale(0.95); opacity: 0; }
-      to { transform: translateY(0) scale(1); opacity: 1; }
-    }
-
-    .terminal-header {
-      background: #081126;
-      padding: 8px 14px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid var(--gold-border);
-      color: var(--gold-light);
-      font-size: 0.75rem;
-    }
-
-    .terminal-close-btn {
-      background: none;
-      border: none;
-      color: var(--text-dim);
-      font-size: 1.1rem;
-      cursor: pointer;
-      padding: 0 4px;
-    }
-
-    .terminal-close-btn:hover {
-      color: #ffffff;
-    }
-
-    .terminal-body {
-      padding: 14px;
-      height: 240px;
-      overflow-y: auto;
-      color: #9bb0d3;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .terminal-input-row {
-      display: flex;
-      align-items: center;
-      padding: 8px 14px;
-      background: #04091a;
-      border-top: 1px solid var(--border-subtle);
-      gap: 8px;
-    }
-
-    .terminal-prompt {
-      color: var(--gold);
-      font-weight: 700;
-    }
-
-    .terminal-input {
-      background: transparent;
-      border: none;
-      outline: none;
-      color: #ffffff;
-      font-family: var(--font-mono);
-      font-size: 0.8rem;
-      flex: 1;
-    }
-
-    /* ── FOOTER ── */
-    footer.site-footer {
-      border-top: 1px solid var(--border-subtle);
-      padding: 30px 0;
-      color: var(--text-dim);
-      font-size: 0.85rem;
-    }
-
-    .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    .back-to-top {
-      font-family: var(--font-mono);
-      color: var(--gold-light);
-      cursor: pointer;
-    }
-
-    .back-to-top:hover {
+    .footer-links a:hover {
+      color: var(--ink);
       text-decoration: underline;
     }
 
-    /* ── RESPONSIVE DESIGN ── */
-    @media (max-width: 1024px) {
+    /* ── Responsive ── */
+    @media (max-width: 680px) {
+      .hero {
+        padding: 36px 0 32px;
+      }
+
       .hero-grid {
         grid-template-columns: 1fr;
-        gap: 48px;
+        gap: 24px;
       }
-      .project-card, .project-card.reversed {
-        grid-template-columns: 1fr;
-      }
-      .buildhub-grid {
-        grid-template-columns: 1fr;
-      }
-      .skills-quad {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .creds-grid {
-        grid-template-columns: 1fr;
-      }
-    }
 
-    @media (max-width: 768px) {
-      .container {
-        padding: 0 20px;
-      }
-      .nav-links {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        background: var(--bg-dark);
-        border-bottom: 1px solid var(--border-subtle);
-        flex-direction: column;
-        padding: 20px 24px;
-        gap: 16px;
-      }
-      .nav-links.open {
-        display: flex;
-      }
-      .mobile-menu-btn {
-        display: block;
-      }
-      .hero-section {
-        padding: 48px 0;
-      }
-      .hero-header-lockup {
-        gap: 20px;
-      }
-      .orbital-portrait-stage {
+      .portrait {
+        order: -1;
         width: 120px;
         height: 120px;
       }
-      .portrait-portal {
-        width: 110px;
-        height: 110px;
-      }
-      .exp-card {
+
+      .entry {
         grid-template-columns: 1fr;
-        gap: 12px;
+        gap: 2px;
       }
-      .skills-quad {
-        grid-template-columns: 1fr;
-      }
-      .contact-card {
-        padding: 36px 20px;
+
+      section {
+        padding: 32px 0;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- ── MOVING CANVAS BACKGROUND WITH INTERACTIVE SHOCKWAVE ── -->
-  <canvas id="canvasBg"></canvas>
-  <div class="ambient-glow"></div>
-
-  <div class="site-wrapper">
-
-    <!-- ═══ HEADER / NAVIGATION ═══ -->
-    <header class="site-header">
-      <div class="container nav-inner">
-        <a href="#" class="brand-link">
-          <span class="brand-orb"></span>
-          <span>Oluwatobiloba Davies</span>
-        </a>
-
-        <nav>
-          <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#credentials">Honors</a></li>
-          </ul>
-        </nav>
-
-        <div style="display:flex; align-items:center; gap:16px;">
-          <a href="#contact" class="btn-nav-cta">Contact ↗</a>
-          <button class="mobile-menu-btn" id="menuToggle" aria-label="Toggle navigation menu">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-          </button>
-        </div>
-      </div>
-    </header>
-
-    <main>
-      <!-- ═══ HERO SECTION ═══ -->
-      <section id="about" class="hero-section">
-        <div class="container">
-
-          <!-- Header Tagline Lockup: Title + Profile Image Side-by-Side -->
-          <div class="hero-header-lockup">
-            <h1 class="hero-title">
-              Hi, I'm Oluwatobiloba.<br>
-              <span class="gold-shimmer">Get to know me.</span>
-            </h1>
-
-            <div class="orbital-portrait-stage">
-              <!-- Circular Portrait -->
-              <div class="portrait-portal">
-                <img 
-                  src="./avatar_preview.jpg" 
-                  alt="Oluwatobiloba Daniel Davies Portrait"
-                  onerror="this.onerror=null; this.src='https://nu-age-cdn.b-cdn.net/avatars/3ae211ec-919e-47f0-b350-dcd22aebb9bd/avatar_88ec113f82b0.jpg';"
-                  loading="eager"
-                />
-              </div>
-            </div>
-          </div>
-
-          <p class="hero-bio">
-            I'm a backend and systems engineer specializing in high-throughput APIs, automated data pipelines, and educational platforms that scale. I work primarily with <a href="#projects" class="hero-skill-link">FastAPI and PostgreSQL</a>, design automated document extraction workflows with <a href="#projects" class="hero-skill-link">n8n</a>, and teach students hands-on software development through <a href="#buildhub" class="hero-skill-link">BuildHub</a>.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#projects" class="btn-gold">Explore My Works ↓</a>
-            <a href="https://github.com/demnzy" target="_blank" rel="noopener noreferrer" class="btn-navy">GitHub ↗</a>
-            <a href="https://linkedin.com/in/oluwatobiloba-davies" target="_blank" rel="noopener noreferrer" class="btn-navy">LinkedIn ↗</a>
-            <button class="btn-navy" onclick="copyEmail()">Copy Email 📋</button>
-          </div>
-
-        </div>
-      </section>
-
-      <!-- ═══ SELECTED WORKS (ONLY NU AGE, KRE8, SUCCEEDQUIZ) ═══ -->
-      <section id="projects" style="padding: 56px 0 96px;">
-        <div class="container">
-          
-          <div class="section-head">
-            <div>
-              <h2 class="section-title">Selected Works</h2>
-            </div>
-            <span class="section-note">Interact with live websites directly in the preview windows below.</span>
-          </div>
-
-          <div class="projects-container">
-
-            <!-- PROJECT 01: NU AGE LMS -->
-            <article class="project-card spotlight-card">
-              <div class="project-info">
-                <div class="project-pill-row">
-                  <span class="pill-active-users">● 260+ Registered Students</span>
-                  <span class="pill-badge">Learning Platform</span>
-                </div>
-
-                <h3 class="project-title">Nu Age LMS</h3>
-
-                <p class="project-summary">
-                  I founded and built <strong>Nu Age</strong> to solve educational fragmentation in Nigerian universities: a low-bandwidth, offline-first learning app with courses, flashcards and timed mock tests, now at <strong>260+ registered student accounts</strong>. Client-side <strong>SQLite</strong> syncs differentially to a <strong>FastAPI and PostgreSQL</strong> backend on reconnection, with a cross-platform UI in <strong>Flet</strong>. It placed <strong>7th overall and won Best Design &amp; UX</strong> at ImpactHack 2026 (448 participants, 104 submissions).
-                </p>
-
-                <div class="tech-pill-list">
-                  <span class="tech-pill">FastAPI</span>
-                  <span class="tech-pill">Python</span>
-                  <span class="tech-pill">PostgreSQL</span>
-                  <span class="tech-pill">SQLite</span>
-                  <span class="tech-pill">AWS EC2</span>
-                  <span class="tech-pill">Docker</span>
-                  <span class="tech-pill">Flet</span>
-                </div>
-
-                <div class="project-links-bar">
-                  <a href="https://nu-age.com.ng" target="_blank" rel="noopener noreferrer" class="link-live">
-                    ↗ Open Platform (nu-age.com.ng)
-                  </a>
-                  <a href="https://nu-age.name.ng" target="_blank" rel="noopener noreferrer" class="link-live">
-                    ↗ Mirror (nu-age.name.ng)
-                  </a>
-                  <a href="https://github.com/demnzy/nu-age-frontend" target="_blank" rel="noopener noreferrer" class="link-live">
-                    ⌥ Frontend Repo
-                  </a>
-                  <a href="https://github.com/demnzy/nu-age-backend" target="_blank" rel="noopener noreferrer" class="link-live">
-                    ⌥ Backend Repo
-                  </a>
-                </div>
-              </div>
-
-              <!-- Interactive Live Simulator: Nu Age -->
-              <div class="live-embed-window">
-                <div class="window-header">
-                  <div class="window-traffic-lights">
-                    <span class="light-dot r"></span>
-                    <span class="light-dot y"></span>
-                    <span class="light-dot g"></span>
-                  </div>
-                  <div class="window-url-bar">
-                    <span>🔒</span> https://nu-age.com.ng
-                  </div>
-                  <a href="https://nu-age.com.ng" target="_blank" rel="noopener noreferrer" class="window-open-btn">Open ↗</a>
-                </div>
-                <div class="iframe-stage" id="stage-nuage">
-                  <iframe src="https://nu-age.com.ng" title="Nu Age LMS Live Embed" loading="lazy"></iframe>
-                </div>
-              </div>
-            </article>
-
-            <!-- PROJECT 02: KRE8 CREATOR OS -->
-            <article class="project-card reversed spotlight-card">
-              <!-- Interactive Live Simulator: KRE8 -->
-              <div class="live-embed-window">
-                <div class="window-header">
-                  <div class="window-traffic-lights">
-                    <span class="light-dot r"></span>
-                    <span class="light-dot y"></span>
-                    <span class="light-dot g"></span>
-                  </div>
-                  <div class="window-url-bar">
-                    <span>🔒</span> https://kre8.com.ng
-                  </div>
-                  <a href="https://kre8.com.ng" target="_blank" rel="noopener noreferrer" class="window-open-btn">Open ↗</a>
-                </div>
-                <div class="iframe-stage" id="stage-kre8">
-                  <iframe src="https://kre8.com.ng" title="KRE8 Live Embed" loading="lazy"></iframe>
-                </div>
-              </div>
-
-              <!-- Project Info: KRE8 -->
-              <div class="project-info">
-                <div class="project-pill-row">
-                  <span class="pill-badge">Creator Studio</span>
-                  <span class="pill-active-users">● Live in Production</span>
-                </div>
-
-                <h3 class="project-title">KRE8: Creator Studio &amp; Multi-LLM Gateway</h3>
-
-                <p class="project-summary">
-                  I built <strong>KRE8</strong> as a full-stack workspace for creators: niche topic synthesis, script generation, timed shot lists and a browser-based teleprompter. An asynchronous <strong>Bring-Your-Own-Key gateway</strong> routes across Gemini, OpenAI, Claude, Groq and DeepSeek, with analytics ingestion via the YouTube Data API and Apify scrapers.
-                </p>
-
-                <div class="tech-pill-list">
-                  <span class="tech-pill">FastAPI</span>
-                  <span class="tech-pill">Python</span>
-                  <span class="tech-pill">PostgreSQL</span>
-                  <span class="tech-pill">Svelte</span>
-                  <span class="tech-pill">LLM Gateway (BYOK)</span>
-                </div>
-
-                <div class="project-links-bar">
-                  <a href="https://kre8.com.ng" target="_blank" rel="noopener noreferrer" class="link-live">
-                    ↗ Open Platform (kre8.com.ng)
-                  </a>
-                  <a href="https://github.com/demnzy/kre8-frontend" target="_blank" rel="noopener noreferrer" class="link-live">
-                    ⌥ Frontend Repo
-                  </a>
-                  <a href="https://github.com/demnzy/kre8-backend" target="_blank" rel="noopener noreferrer" class="link-live">
-                    ⌥ Backend Repo
-                  </a>
-                </div>
-              </div>
-            </article>
-
-            <!-- PROJECT 03: SUCCEEDQUIZ -->
-            <article class="project-card spotlight-card">
-              <div class="project-info">
-                <div class="project-pill-row">
-                  <span class="pill-badge">ReadWrite Data Solutions</span>
-                  <span class="pill-active-users">● Open-Source Pipelines</span>
-                </div>
-
-                <h3 class="project-title">SucceedQuiz Automation Pipeline</h3>
-
-                <p class="project-summary">
-                  At ReadWrite Data Solutions, I built the AI extraction pipeline behind <strong>SucceedQuiz</strong> (<a href="https://succeedquiz.com" target="_blank" style="color:var(--gold-light); text-decoration:underline;">succeedquiz.com</a>). Educators often have past exam questions locked inside scanned PDFs. Using <strong>n8n</strong>, olmOCR for vision-based PDF parsing and Llama 3.3 for structured extraction, the pipeline converts them into schema-validated JSON for PostgreSQL. I also authored two open-source GitHub Actions pipelines (v1, v2) that turn extracted tables into LMS-ready workbooks; v2 adds hotspot, drag-and-drop and scenario question types.
-                </p>
-
-                <div class="tech-pill-list">
-                  <span class="tech-pill">n8n Orchestration</span>
-                  <span class="tech-pill">Llama 3.3 Vision</span>
-                  <span class="tech-pill">olmOCR</span>
-                  <span class="tech-pill">JavaScript Accumulators</span>
-                  <span class="tech-pill">PostgreSQL</span>
-                </div>
-
-                <div class="project-links-bar">
-                  <a href="https://succeedquiz.com" target="_blank" rel="noopener noreferrer" class="link-live">
-                    ↗ Open Platform (succeedquiz.com)
-                  </a>
-                  <a href="https://github.com/demnzy/question-bank-automation-bot" target="_blank" rel="noopener noreferrer" class="link-live">
-                    ⌥ GitHub (v1 Pipeline)
-                  </a>
-                  <a href="https://github.com/demnzy/question-bank-automation-bot-v2" target="_blank" rel="noopener noreferrer" class="link-live">
-                    ⌥ GitHub (v2 Engine)
-                  </a>
-                </div>
-              </div>
-
-              <!-- Interactive Live Simulator: SucceedQuiz -->
-              <div class="live-embed-window">
-                <div class="window-header">
-                  <div class="window-traffic-lights">
-                    <span class="light-dot r"></span>
-                    <span class="light-dot y"></span>
-                    <span class="light-dot g"></span>
-                  </div>
-                  <div class="window-url-bar">
-                    <span>🔒</span> https://succeedquiz.com
-                  </div>
-                  <a href="https://succeedquiz.com" target="_blank" rel="noopener noreferrer" class="window-open-btn">Open ↗</a>
-                </div>
-                <div class="iframe-stage" id="stage-sq">
-                  <iframe src="https://succeedquiz.com" title="SucceedQuiz Live Embed" loading="lazy"></iframe>
-                </div>
-              </div>
-            </article>
-
-          </div>
-        </div>
-      </section>
-
-
-
-      <!-- ═══ BUILDHUB SPOTLIGHT ═══ -->
-      <section id="buildhub" style="padding: 16px 0 80px;">
-        <div class="container">
-          
-          <div class="buildhub-banner spotlight-card">
-            <div class="buildhub-grid">
-              <div>
-                <h2 class="buildhub-headline">
-                  BuildHub: <span class="font-serif" style="color:var(--gold-light); font-size:1.06em;">Teaching</span> Students to Build
-                </h2>
-
-                <p class="buildhub-p">
-                  I founded <strong>BuildHub</strong> at FUTMinna as an open student computing community. I authored a 3-day beginner curriculum (2.5 hours/day) covering Python, OOP, Pandas, PyTorch tensors, Datasets/DataLoaders and the training loop, plus a Flet desktop app serving a trained model (<a href="https://github.com/demnzy/pytorch-x-flet" target="_blank" rel="noopener noreferrer" style="color:var(--gold-light); text-decoration:underline;">pytorch-x-flet</a>). We have taught <strong>33 students</strong> across two cohorts.
-                </p>
-
-                <p class="buildhub-p">
-                  We operate a dual-structure model: combining open digital learning through our YouTube channel (<a href="https://www.youtube.com/@buildhubbers" target="_blank" rel="noopener noreferrer" style="color:var(--gold-light); text-decoration:underline;">@buildhubbers</a>) with local, physical workforce training cohorts at FUTMinna.
-                </p>
-
-                <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:20px; align-items:center;">
-                  <span class="pill-active-users">● 33 Students · 2 Cohorts</span>
-                  <span class="pill-badge">Physical Cohorts at FUTMinna</span>
-                  <a href="https://www.youtube.com/@buildhubbers" target="_blank" rel="noopener noreferrer" class="link-live" style="margin-left:4px;">
-                    ▶ YouTube (@buildhubbers) ↗
-                  </a>
-                </div>
-              </div>
-
-              <div class="buildhub-pillars-stack">
-                <div class="pillar-card">
-                  <div class="pillar-head">
-                    <a href="https://www.youtube.com/@buildhubbers" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:6px;">
-                      Global Digital Learning (YouTube) ↗
-                    </a>
-                  </div>
-                  <div class="pillar-text">
-                    Sharing open educational hardware resources and tutorials through our YouTube channel (<a href="https://www.youtube.com/@buildhubbers" target="_blank" rel="noopener noreferrer" style="color:var(--gold-light); text-decoration:underline;">@buildhubbers</a>) to democratize STEM education.
-                  </div>
-                </div>
-
-                <div class="pillar-card">
-                  <div class="pillar-head">Physical Workforce Cohorts at FUTMinna</div>
-                  <div class="pillar-text">
-                    Leading in-person cohorts on campus where undergraduates learn Python, Pandas and PyTorch by building and training a model end to end.
-                  </div>
-                </div>
-
-                <div class="pillar-card">
-                  <div class="pillar-head">Peer Engineering Ecosystem</div>
-                  <div class="pillar-text">
-                    Establishing an open-community framework for peer-to-peer engineering collaboration, technical mentorship, and student competition teams.
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      <!-- ═══ WORK EXPERIENCE (INTERACTIVE FILTER TABS) ═══ -->
-      <section id="experience" style="padding: 24px 0 80px;">
-        <div class="container">
-          
-          <div class="section-head">
-            <div>
-              <h2 class="section-title">Work Experience</h2>
-            </div>
-            <span class="section-note">Where I have built systems, managed communities, and engineered pipelines.</span>
-          </div>
-
-          <!-- Interactive Filter Tabs -->
-          <div class="filter-tabs-bar">
-            <button class="filter-tab active" data-filter="all">All Roles</button>
-            <button class="filter-tab" data-filter="ai-data">AI & Data Engineering</button>
-            <button class="filter-tab" data-filter="systems">Systems & Full Stack</button>
-            <button class="filter-tab" data-filter="community">Leadership & Education</button>
-          </div>
-
-          <div class="experience-stack">
-            
-            <!-- EXP 1: PyTorch Nigeria -->
-            <div class="exp-card spotlight-card" data-category="community ai-data">
-              <div>
-                <div class="exp-period">OCT 2026 - PRESENT</div>
-                <h3 class="exp-company">PyTorch Nigeria Community (independent)</h3>
-                <div class="exp-geo">Nigeria · Remote</div>
-              </div>
-              <div>
-                <h4 class="exp-role">Community Manager</h4>
-                <p class="exp-narrative">
-                  I help run an independent Nigerian community for PyTorch learners. It is not affiliated with the PyTorch Foundation.
-                </p>
-                <ul class="exp-bullets">
-                  <li>I moderate technical discussions on WhatsApp and LinkedIn and organize study topics.</li>
-                  <li>I coordinate virtual webinars on practical deep learning with PyTorch.</li>
-                </ul>
-              </div>
-            </div>
-
-            <!-- EXP 2: ReadWrite DS -->
-            <div class="exp-card spotlight-card" data-category="ai-data systems">
-              <div>
-                <div class="exp-period">OCT 2025 - PRESENT</div>
-                <h3 class="exp-company">ReadWrite Data Solutions</h3>
-                <div class="exp-geo">Lagos State, Nigeria · Remote</div>
-              </div>
-              <div>
-                <h4 class="exp-role">Data Engineering & Automation Intern</h4>
-                <p class="exp-narrative">
-                  I design and deploy fault-tolerant AI data pipelines that process high-volume documents and convert them into structured, schema-validated data.
-                </p>
-                <ul class="exp-bullets">
-                  <li>I built the automated content pipeline for <strong>SucceedQuiz</strong>, using vision models (Llama 3.3 and olmOCR) in <strong>n8n</strong> to convert scanned exam PDFs into validated JSON schemas.</li>
-                  <li>I wrote custom JavaScript accumulator and aggregator modules to maintain state across large batch runs and manage API rate limits safely.</li>
-                  <li>I authored and maintain two open-source <strong>GitHub Actions</strong> pipelines (v1, v2) that turn extracted exam tables and PDFs into LMS-ready workbooks; v2 adds hotspot, drag-and-drop and scenario question types, crops figures from PDFs and removes duplicates from overlapping extraction chunks.</li>
-                  <li>I instructed <strong>265 learners</strong> across 9 live technical training sessions on API integration, automated workflows and LLM-assisted pipelines.</li>
-                </ul>
-              </div>
-            </div>
-
-            <!-- EXP 3: BuildHub -->
-            <div class="exp-card spotlight-card" data-category="community systems">
-              <div>
-                <div class="exp-period">JUL 2025 - PRESENT</div>
-                <h3 class="exp-company">BuildHub</h3>
-                <div class="exp-geo">Minna, Niger State · Hybrid</div>
-              </div>
-              <div>
-                <h4 class="exp-role">Founder & Lead Instructor</h4>
-                <p class="exp-narrative">
-                  I established the strategic vision and operational framework for BuildHub, an open student computing community at FUTMinna.
-                </p>
-                <ul class="exp-bullets">
-                  <li>Overseeing our dual-structure model, combining global digital learning on YouTube (<a href="https://www.youtube.com/@buildhubbers" target="_blank" rel="noopener noreferrer" style="color:var(--gold-light); text-decoration:underline;">@buildhubbers</a>) with physical workforce training cohorts at FUTMinna.</li>
-                  <li>Authored a 3-day beginner curriculum (Python, OOP, Pandas, PyTorch tensors, the training loop, and a Flet app serving a trained model) and taught 33 students across two cohorts.</li>
-                </ul>
-              </div>
-            </div>
-
-            <!-- EXP 4: Nu Age -->
-            <div class="exp-card spotlight-card" data-category="systems ai-data">
-              <div>
-                <div class="exp-period">AUG 2026 - PRESENT</div>
-                <h3 class="exp-company">Nu Age LMS</h3>
-                <div class="exp-geo">Nigeria · Remote</div>
-              </div>
-              <div>
-                <h4 class="exp-role">Founder & Full-Stack Engineer</h4>
-                <p class="exp-narrative">
-                  I built and launched Nu Age (<a href="https://nu-age.com.ng" target="_blank" style="color:var(--gold-light); text-decoration:underline;">nu-age.com.ng</a>) to give Nigerian undergraduates a faster, unified learning platform.
-                </p>
-                <ul class="exp-bullets">
-                  <li>I built an offline-first learning app: client-side <strong>SQLite</strong> with differential sync to a <strong>FastAPI</strong> and <strong>PostgreSQL</strong> backend, a <strong>Flet</strong> cross-platform UI, and Docker deployment on AWS EC2.</li>
-                  <li>I grew the platform to <strong>260+ registered student accounts</strong>; it placed 7th overall and won Best Design &amp; UX at ImpactHack 2026.</li>
-                </ul>
-              </div>
-            </div>
-
-            <!-- EXP: KRE8 -->
-            <div class="exp-card spotlight-card" data-category="systems ai-data">
-              <div>
-                <div class="exp-period">SEP 2026 - PRESENT</div>
-                <h3 class="exp-company">KRE8</h3>
-                <div class="exp-geo">Nigeria · Remote</div>
-              </div>
-              <div>
-                <h4 class="exp-role">Founder & Full-Stack Engineer</h4>
-                <p class="exp-narrative">I built a creator studio and multi-LLM gateway (<a href="https://kre8.com.ng" target="_blank" style="color:var(--gold-light); text-decoration:underline;">kre8.com.ng</a>).</p>
-                <ul class="exp-bullets">
-                  <li>Built topic synthesis, script generation, timed shot lists and a browser-based teleprompter on <strong>FastAPI, PostgreSQL and Svelte</strong>.</li>
-                  <li>Implemented an asynchronous Bring-Your-Own-Key gateway routing across Gemini, OpenAI, Claude, Groq and DeepSeek, with analytics ingestion via the YouTube Data API and Apify scrapers.</li>
-                </ul>
-              </div>
-            </div>
-
-            <!-- EXP 5: NIHUB FUTMinna -->
-            <div class="exp-card spotlight-card" data-category="systems ai-data">
-              <div>
-                <div class="exp-period">SEP 2025 - FEB 2026</div>
-                <h3 class="exp-company">NIHUB, FUTMinna</h3>
-                <div class="exp-geo">Minna · Huawei ICT Initiative</div>
-              </div>
-              <div>
-                <h4 class="exp-role">Backend Developer (Disaster Prediction Initiative)</h4>
-                <p class="exp-narrative">
-                  I was a core backend developer on <em>Profesi</em>, a real-time natural disaster prediction platform built under the Huawei ICT research program.
-                </p>
-                <ul class="exp-bullets">
-                  <li>I built asynchronous REST APIs in FastAPI connecting our prediction models to the user-facing web dashboard.</li>
-                  <li>I optimized our PostgreSQL queries and connection pooling to ensure disaster alert notifications trigger in under one second.</li>
-                </ul>
-              </div>
-            </div>
-
-            <!-- EXP 6: Inda Realty (PRESERVED) -->
-            <div class="exp-card spotlight-card" data-category="systems">
-              <div>
-                <div class="exp-period">NOV 2025 - JAN 2026</div>
-                <h3 class="exp-company">Inda Realty</h3>
-                <div class="exp-geo">Lagos State, Nigeria · Remote</div>
-              </div>
-              <div>
-                <h4 class="exp-role">Frontend Engineer (Contract)</h4>
-                <p class="exp-narrative">
-                  I led frontend development for Inda's real estate intelligence and portfolio management SaaS platform.
-                </p>
-                <ul class="exp-bullets">
-                  <li>I architected a type-safe User Portal and Settings module in <strong>React and TypeScript</strong>, handling multi-view state for subscription tiers, data contribution credits, and user preferences.</li>
-                  <li>I implemented user profile settings and subscription billing modules against RESTful backend endpoints, with type-safe form validation.</li>
-                </ul>
-              </div>
-            </div>
-
-            <!-- EXP 7: CODeL FUTMinna -->
-            <div class="exp-card spotlight-card" data-category="systems community">
-              <div>
-                <div class="exp-period">AUG 2025 - DEC 2025</div>
-                <h3 class="exp-company">CODeL, FUTMinna</h3>
-                <div class="exp-geo">Minna · Distance Learning Center</div>
-              </div>
-              <div>
-                <h4 class="exp-role">Full Stack Engineer</h4>
-                <p class="exp-narrative">
-                  I worked with the digital transformation team to structure and organize the university's distance learning platform and digital library.
-                </p>
-                <ul class="exp-bullets">
-                  <li>I assisted in deploying and populating the online library to make academic resources smoothly accessible to thousands of distance students.</li>
-                </ul>
-              </div>
-            </div>
-
-            <!-- EXP 8: GiftedBrain Academy -->
-            <div class="exp-card spotlight-card" data-category="community">
-              <div>
-                <div class="exp-period">JAN 2026 - APR 2026</div>
-                <h3 class="exp-company">GiftedBrain Academy</h3>
-                <div class="exp-geo">Minna, Nigeria</div>
-              </div>
-              <div>
-                <h4 class="exp-role">JAMB Tutor: Physics & Mathematics</h4>
-                <p class="exp-narrative">
-                  I provided intensive instruction in Physics and Advanced Mathematics for candidates preparing for the competitive Nigerian university entrance examination (JAMB UTME).
-                </p>
-                <ul class="exp-bullets">
-                  <li>Delivered diagnostic problem-solving strategies and targeted exam coaching, with all <strong>15 students scoring 200+ out of 400</strong> in JAMB UTME.</li>
-                </ul>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </section>
-
-      <!-- ═══ TECHNICAL EXPERTISE ═══ -->
-      <section id="skills" style="padding: 16px 0 80px;">
-        <div class="container">
-          
-          <div class="section-head">
-            <div>
-              <h2 class="section-title">Technical Expertise</h2>
-            </div>
-            <span class="section-note">Tools and frameworks I use to build production systems.</span>
-          </div>
-
-          <div class="skills-quad">
-            <div class="skill-card spotlight-card">
-              <h3 class="skill-card-head">Backend Architecture</h3>
-              <ul class="skill-items">
-                <li>FastAPI &amp; RESTful APIs</li>
-                <li>Asynchronous Python (AsyncIO)</li>
-                <li>Microservice Design</li>
-                <li>Pydantic &amp; Data Schemas</li>
-                <li>Redis Caching &amp; Queues</li>
-                <li>Authentication &amp; Security</li>
-              </ul>
-            </div>
-
-            <div class="skill-card spotlight-card">
-              <h3 class="skill-card-head">Backend &amp; Data</h3>
-              <ul class="skill-items">
-                <li>FastAPI &amp; REST APIs</li>
-                <li>SQLAlchemy &amp; Pydantic</li>
-                <li>PostgreSQL &amp; SQLite</li>
-                <li>n8n Pipelines</li>
-                <li>GitHub Actions</li>
-                <li>pandas &amp; PyMuPDF</li>
-              </ul>
-            </div>
-
-            <div class="skill-card spotlight-card">
-              <h3 class="skill-card-head">Frontend &amp; UI</h3>
-              <ul class="skill-items">
-                <li>React &amp; TypeScript</li>
-                <li>Svelte</li>
-                <li>Flet (cross-platform UI)</li>
-                <li>HTML5 &amp; CSS3</li>
-                <li>Tailwind CSS</li>
-              </ul>
-            </div>
-
-            <div class="skill-card spotlight-card">
-              <h3 class="skill-card-head">Languages &amp; Tooling</h3>
-              <ul class="skill-items">
-                <li>Python</li>
-                <li>TypeScript &amp; JavaScript</li>
-                <li>SQL</li>
-                <li>C / C++ (Embedded &amp; Systems)</li>
-                <li>LLM APIs (OpenAI, Gemini, Claude, Groq)</li>
-                <li>Git, Docker, Linux &amp; Bash</li>
-              </ul>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      <!-- ═══ HONORS & VERIFIED CERTIFICATIONS ═══ -->
-      <section id="credentials" style="padding: 16px 0 80px;">
-        <div class="container">
-          
-          <div class="section-head">
-            <div>
-              <h2 class="section-title">Honors &amp; Certifications</h2>
-            </div>
-            <span class="section-note">Global competitions, hackathons, and verified technical credentials.</span>
-          </div>
-
-          <div class="creds-grid">
-            
-            <!-- Left: Awards & Competitions -->
-            <div class="cred-panel spotlight-card">
-              <div class="panel-head">
-                <span>Awards &amp; Competitions</span>
-              </div>
-
-              <ul class="honors-column">
-                <li class="honor-row">
-                  <div class="honor-title">7th Place Overall &amp; Best Design &amp; UX · ImpactHack 2026</div>
-                  <div class="honor-issuer">Online student hackathon on Devpost · 448 participants, 104 submissions · Oct 2026</div>
-                </li>
-                <li class="honor-row">
-                  <div class="honor-title">NASA Space Apps Challenge 2025</div>
-                  <div class="honor-issuer">Genesis Project Backend &amp; Science API Synthesis</div>
-                </li>
-                <li class="honor-row">
-                  <div class="honor-title">BIEA STEM Competition 2026 Future Tech Award</div>
-                  <div class="honor-issuer">British International Education Association (BIEA) · Jul 2026 · Team submission</div>
-                  <a href="https://certificate.givemycertificate.com/c/91977dbf-20e0-4b80-bf01-eda3dc737419" target="_blank" rel="noopener noreferrer" class="verify-link">Verify Credential ↗</a>
-                </li>
-                <li class="honor-row">
-                  <div class="honor-title">BIEA STEM Competition 2025 Future Leaders Award</div>
-                  <div class="honor-issuer">British International Education Association (BIEA) · Jan 2025 · Team submission</div>
-                  <a href="https://certificate.givemycertificate.com/c/8e102489-4fa7-42c4-94b1-5a7be278946b" target="_blank" rel="noopener noreferrer" class="verify-link">Verify Credential ↗</a>
-                </li>
-                <li class="honor-row">
-                  <div class="honor-title">BIEA STEM Star Award</div>
-                  <div class="honor-issuer">British International Education Association (BIEA) · Jan 2025</div>
-                  <a href="https://certificate.givemycertificate.com/c/6d1a49e7-248c-427e-9a45-b11be41dcf6f" target="_blank" rel="noopener noreferrer" class="verify-link">Verify Credential ↗</a>
-                </li>
-                <li class="honor-row">
-                  <div class="honor-title">MIAENG Member</div>
-                  <div class="honor-issuer">International Association of Engineers (IAENG) · Member ID: 555123</div>
-                </li>
-              </ul>
-            </div>
-
-            <!-- Right: Verified Certifications -->
-            <div class="cred-panel spotlight-card">
-              <div class="panel-head">
-                <span>Verified Certifications</span>
-                <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--gold-light);">15 Verified</span>
-              </div>
-
-              <ul class="cert-list">
-                <li class="cert-row">
-                  <span>Using GenAI in Manuscript Prep</span>
-                  <span class="cert-org">Elsevier Academy</span>
-                </li>
-                <li class="cert-row">
-                  <span>Data Structures & Algorithms in Python</span>
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span class="cert-org">DataCamp</span>
-                    <a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/2109fadbee5a6a877786bad8dfdce8b7f3333ac0" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">Verify ↗</a>
-                  </div>
-                </li>
-                <li class="cert-row">
-                  <span>Intermediate Python</span>
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span class="cert-org">DataCamp</span>
-                    <a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/2bc17c78cb11dbc41001e99eeef7e7fb22728d51" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">Verify ↗</a>
-                  </div>
-                </li>
-                <li class="cert-row">
-                  <span>Introduction to Relational Databases in SQL</span>
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span class="cert-org">DataCamp</span>
-                    <a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/e8af3deb2c7637f6508cd2373e70eaa9a3a47cff" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">Verify ↗</a>
-                  </div>
-                </li>
-                <li class="cert-row">
-                  <span>Introduction to Python</span>
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span class="cert-org">DataCamp</span>
-                    <a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/ac3bd5e8318f96eed1822d4f599ef39ec5fe3c26" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">Verify ↗</a>
-                  </div>
-                </li>
-                <li class="cert-row">
-                  <span>Programming with Python Professional</span>
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span class="cert-org">OpenEDG</span>
-                    <a href="https://www.linkedin.com/learning/certificates/89982915e1b98d8330be6e03c29e7d44cb6bf7b5da5097892a2049783a50515a/" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">Verify ↗</a>
-                  </div>
-                </li>
-                <li class="cert-row">
-                  <span>REST API (Intermediate)</span>
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span class="cert-org">HackerRank</span>
-                    <a href="https://www.hackerrank.com/certificates/a6c58d4d9050" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">Verify ↗</a>
-                  </div>
-                </li>
-                <li class="cert-row">
-                  <span>SQL (Basic)</span>
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span class="cert-org">HackerRank</span>
-                    <a href="https://www.hackerrank.com/certificates/e48cf80db5e0" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">Verify ↗</a>
-                  </div>
-                </li>
-                <li class="cert-row">
-                  <span>Python (Basic)</span>
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span class="cert-org">HackerRank</span>
-                    <a href="https://www.hackerrank.com/certificates/6ce88b253d99" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">Verify ↗</a>
-                  </div>
-                </li>
-                <li class="cert-row">
-                  <span>JavaScript (Basic)</span>
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span class="cert-org">HackerRank</span>
-                    <a href="https://www.hackerrank.com/certificates/7210331f562f" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">Verify ↗</a>
-                  </div>
-                </li>
-                <li class="cert-row">
-                  <span>Building REST APIs with FastAPI</span>
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span class="cert-org">LinkedIn</span>
-                    <a href="https://www.linkedin.com/learning/certificates/bcf2514a597d73aea18c3d96a3f01e9436831fc9d44a03d5ee336ca3e5c6219e/" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">Verify ↗</a>
-                  </div>
-                </li>
-                <li class="cert-row">
-                  <span>Python Object-Oriented Programming</span>
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span class="cert-org">LinkedIn</span>
-                    <a href="https://www.linkedin.com/learning/certificates/c80e46a0e318a420b546838e1fd1358bcbba0eedf4dee032c46d60463e800a84/" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">Verify ↗</a>
-                  </div>
-                </li>
-                <li class="cert-row">
-                  <span>Data Engineering Foundations</span>
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span class="cert-org">LinkedIn</span>
-                    <a href="https://www.linkedin.com/learning/certificates/dabe65c3011f98777e651d9e6729f43e09f8b5bf30e7241788c9e594f6e4f273/" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">Verify ↗</a>
-                  </div>
-                </li>
-                <li class="cert-row">
-                  <span>Power BI Beginner to Pro Workshop</span>
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span class="cert-org">Pragmatic Works</span>
-                    <a href="https://certificationcompletion.blob.core.windows.net/certifications/PowerBIBeginnertoProWorkshop-OluwatobilobaDavies" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">Verify ↗</a>
-                  </div>
-                </li>
-                <li class="cert-row">
-                  <span>Machine Learning Professional (CSIP)</span>
-                  <span class="cert-org">Coding Samurai</span>
-                </li>
-              </ul>
-            </div>
-
-          </div>
-        </div>
-      </section>
-
-      <!-- ═══ CONTACT BANNER ═══ -->
-      <section id="contact" class="container">
-        <div class="contact-card spotlight-card">
-          <h2 class="contact-title">Let's build something <span class="font-serif" style="color:var(--gold-light); font-size:1.06em;">exceptional</span> together.</h2>
-          <p class="contact-body">
-            I'm open to remote engineering roles, backend internships, and SIWES placements (UTC+1). If you have a platform to scale, an API to build, or workflows to automate, reach out.
-          </p>
-          <div class="contact-action-bar">
-            <div class="email-box">
-              <span>✉</span>
-              <span id="emailVal">daviestobi3@gmail.com</span>
-              <button class="btn-copy" id="copyBtn" onclick="copyEmail()">Copy</button>
-            </div>
-            <a href="mailto:daviestobi3@gmail.com" class="btn-gold">Send an Email ↗</a>
-            <a href="https://linkedin.com/in/oluwatobiloba-davies" target="_blank" rel="noopener noreferrer" class="btn-navy">LinkedIn ↗</a>
-            <a href="https://github.com/demnzy" target="_blank" rel="noopener noreferrer" class="btn-navy">GitHub ↗</a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- ═══ FOOTER ═══ -->
-    <footer class="site-footer">
-      <div class="container footer-inner">
+  <header>
+    <div class="wrap nav-bar">
+      <a href="#" class="site-name">Oluwatobiloba Davies</a>
+      <nav aria-label="Primary navigation">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#honors">Honors</a>
+        <a href="./Oluwatobiloba_Davies_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <!-- Bio / Intro -->
+    <div class="hero">
+      <div class="hero-grid">
         <div>
-          © 2026 Oluwatobiloba Daniel Davies · Backend &amp; Systems Engineer · Minna, Nigeria
+          <h1>Oluwatobiloba Davies</h1>
+          <div class="hero-sub">Mechatronics Engineering · Federal University of Technology, Minna</div>
+
+          <p>
+            I am a third-year Mechatronics Engineering undergraduate at FUT Minna (CGPA 4.96/5.00, 3rd of 153). My work sits at the intersection of embedded machine learning, acoustic and physiological sensing, scientific computing, and offline-first software systems built for low-connectivity environments.
+          </p>
+          <p>
+            Currently, I am conducting undergraduate research under Dr.&nbsp;J.&nbsp;A.&nbsp;Bala on audio-based mosquito species identification for rural Nigeria, interning in data engineering and workflow automation at ReadWrite Data Solutions, and leading the <a href="https://futml.vercel.app" target="_blank" rel="noopener noreferrer">PyTorch Students Club at FUTMinna</a>.
+          </p>
+
+          <div class="hero-links">
+            <a href="mailto:daviestobi3@gmail.com">daviestobi3@gmail.com</a>
+            <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy email address">(Copy)</button>
+            <a href="https://github.com/demnzy" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://linkedin.com/in/oluwatobiloba-davies" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="./Oluwatobiloba_Davies_CV.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
+          </div>
         </div>
-        <div style="display:flex; align-items:center; gap:16px;">
-          <button class="btn-nav-terminal" id="openTerminalBtn" title="Launch Interactive Terminal">
-            <span>&gt;_</span>
-            <span>Console</span>
-          </button>
-          <a href="#about" class="back-to-top">Back to Top ↑</a>
+
+        <div class="portrait">
+          <img src="./avatar_preview.jpg" alt="Oluwatobiloba Davies" width="168" height="168" loading="eager"/>
         </div>
       </div>
-    </footer>
-
-  </div>
-
-  <!-- ═══ INTERACTIVE DEVELOPER CONSOLE DRAWER ═══ -->
-  <div id="terminalDrawer">
-    <div class="terminal-header">
-      <span>tobi@dev:~ (Interactive Console)</span>
-      <button class="terminal-close-btn" id="closeTerminalBtn">×</button>
     </div>
-    <div class="terminal-body" id="terminalOutput">
-      <div>Welcome to Oluwatobiloba's systems console.</div>
-      <div>Type <span style="color:var(--gold-light);">help</span> to see available commands.</div>
-    </div>
-    <div class="terminal-input-row">
-      <span class="terminal-prompt">$</span>
-      <input type="text" id="terminalInput" class="terminal-input" placeholder="try 'projects', 'repos', 'contact'..." autocomplete="off"/>
-    </div>
-  </div>
 
-  <!-- ═══ JAVASCRIPT: INTERACTIVE CANVAS, SIMULATOR, FILTERS, TERMINAL ═══ -->
+    <!-- Research & Scientific Computing -->
+    <section id="research">
+      <h2>Research &amp; Scientific Computing</h2>
+      <div class="entry-list">
+
+        <article class="entry">
+          <div class="entry-date">Aug 2026 – Present</div>
+          <div>
+            <div class="entry-title">
+              Audio-Based Mosquito Identification
+              <span class="entry-links">(<a href="https://github.com/demnzy/acoustic-vector-identification" target="_blank" rel="noopener noreferrer">Code</a>)</span>
+            </div>
+            <p class="entry-body">
+              Authoring a literature review under Dr.&nbsp;J.&nbsp;A.&nbsp;Bala on audio-based intelligent systems for identifying malaria-carrying mosquito species in rural Nigeria, where unreliable night-time electricity makes camera monitoring impractical. Trained and compressed a lightweight PyTorch audio classifier (~21&nbsp;KB; 81.5% test accuracy across 28,000 recordings) to distinguish six mosquito species and background noise from wingbeat sound alone, and deployed it onto an ESP32 microcontroller wired to a digital microphone (14&nbsp;ms on-chip inference).
+            </p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-date">Oct 2026</div>
+          <div>
+            <div class="entry-title">
+              Multi-Fidelity GP Surrogate for 2D Heat Conduction
+              <span class="entry-links">(<a href="https://github.com/demnzy/multitask-pde-surrogate" target="_blank" rel="noopener noreferrer">Code</a>)</span>
+            </div>
+            <p class="entry-body">
+              Built a two-resolution 2D heat-flow simulator in PyTorch paired with a GPyTorch multi-fidelity Gaussian process surrogate that chooses when to run fast coarse simulations versus detailed fine ones to save compute. Predicted temperature within 0.0076&nbsp;°C on unseen test cases while analyzing how software overhead narrows expected speedups on small grids.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Selected Projects -->
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <div class="entry-list">
+
+        <article class="entry">
+          <div class="entry-date">Jun 2026 – Present</div>
+          <div>
+            <div class="entry-title">
+              HemaFend: Offline Blood-Pressure Monitoring System
+              <span class="entry-links">(<a href="https://hemafend.vercel.app" target="_blank" rel="noopener noreferrer">Link</a>, <a href="https://github.com/demnzy/hemafend" target="_blank" rel="noopener noreferrer">Code</a>)</span>
+            </div>
+            <p class="entry-body">
+              Prototyped an offline-first blood-pressure monitoring and alert system for low-connectivity communities via an interactive web simulator using synthetic readings ahead of physical cuff fabrication. Pairs fixed clinical crisis thresholds (&ge;&nbsp;180/120&nbsp;mmHg) with a lightweight PyTorch trend-detection model, local storage, and an authenticated SMS alert fallback.
+            </p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-date">Nov 2026 – Present</div>
+          <div>
+            <div class="entry-title">
+              ARES-MAP: Martian Hazard &amp; Route Mapping
+              <span class="entry-links">(<a href="https://github.com/demnzy/ares-map-backend" target="_blank" rel="noopener noreferrer">Code</a>)</span>
+            </div>
+            <p class="entry-body">
+              Trained a PyTorch weather model on NASA Perseverance and Curiosity rover datasets to forecast Martian temperature, wind, dust, and radiation (<em>R</em><sup>2</sup>&nbsp;=&nbsp;0.91 held-out) and built a FastAPI backend combining forecasts with NASA Jezero Crater elevation maps to generate hazard layers for an interactive 3D route simulator. Selected as a <strong>Global Nominee in the 2026 NASA International Space Apps Challenge</strong> (181,835 participants across 593 events worldwide).
+            </p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-date">Nov 2024 – Present</div>
+          <div>
+            <div class="entry-title">
+              Nu Age: Offline-First Learning Platform
+              <span class="entry-links">(<a href="https://nu-age.com.ng" target="_blank" rel="noopener noreferrer">Link</a>)</span>
+            </div>
+            <p class="entry-body">
+              Built an offline-first learning ecosystem for Nigerian university students that stores courses, flashcards, and timed mock tests locally in SQLite and syncs differentially to a FastAPI and PostgreSQL backend when connectivity returns. Used by 280+ registered undergraduates across 4 universities.
+            </p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-date">Sep 2026 – Present</div>
+          <div>
+            <div class="entry-title">
+              Kre8: Creator Operating System
+              <span class="entry-links">(<a href="https://kre8.com.ng" target="_blank" rel="noopener noreferrer">Link</a>)</span>
+            </div>
+            <p class="entry-body">
+              Co-building a full-stack workflow workspace for video creators that turns niche news and raw ideas into structured, ready-to-film scripts, backed by FastAPI, PostgreSQL, Svelte, and a bring-your-own-key multi-LLM gateway.
+            </p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-date">Apr – May 2025</div>
+          <div>
+            <div class="entry-title">YieldHorizon &amp; FarmLink: Smart Soil Probe &amp; Rainfall Model</div>
+            <p class="entry-body">
+              Designed and simulated an analog soil-sensing circuit in Proteus and built an LSTM rainfall prediction model to help smallholder farmers track soil conditions and plan planting. Awarded the <strong>Global Future Leaders Award</strong> at the 2025 BIEA International STEM Competition.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Experience & Leadership -->
+    <section id="experience">
+      <h2>Experience &amp; Leadership</h2>
+      <div class="entry-list">
+
+        <article class="entry">
+          <div class="entry-date">Oct 2025 – Present</div>
+          <div>
+            <div class="entry-title">
+              Data Engineering &amp; Automation Intern
+              <span class="entry-meta">· ReadWrite Data Solutions (Remote)</span>
+            </div>
+            <p class="entry-body">
+              Built and maintained open-source document-processing pipelines (<a href="https://github.com/demnzy/question-bank-automation-bot" target="_blank" rel="noopener noreferrer">v1</a>, <a href="https://github.com/demnzy/question-bank-automation-bot-v2" target="_blank" rel="noopener noreferrer">v2</a>) in n8n using vision and language models to convert scanned exam PDFs into structured digital workbooks with automated figure extraction. Led 9 live workshops teaching practical workflow automation and API integration to 265 beginners.
+            </p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-date">Nov 2026 – Present</div>
+          <div>
+            <div class="entry-title">
+              Founding President
+              <span class="entry-meta">· PyTorch Students Club, FUTMinna</span>
+            </div>
+            <p class="entry-body">
+              Founded FUTMinna's first PyTorch student community (220+ undergraduates; 10-member executive council) to widen practical AI education on campus through structured PyTorch study tracks, hands-on coding labs, peer research groups, and a custom <a href="https://futml.vercel.app" target="_blank" rel="noopener noreferrer">student portal</a>.
+            </p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-date">Oct 2026 – Present</div>
+          <div>
+            <div class="entry-title">
+              Community Manager
+              <span class="entry-meta">· PyTorch Nigeria Community</span>
+            </div>
+            <p class="entry-body">
+              Coordinate technical study tracks, discussions, and webinars helping Nigerian undergraduates bridge coursework and applied machine learning.
+            </p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-date">Jul 2025 – Present</div>
+          <div>
+            <div class="entry-title">
+              Founder &amp; Lead Instructor
+              <span class="entry-meta">· BuildHub</span>
+            </div>
+            <p class="entry-body">
+              Built a student-run hardware and computing community with an active <a href="https://www.youtube.com/@buildhubbers" target="_blank" rel="noopener noreferrer">YouTube channel</a> and in-person campus cohorts teaching Python, electronics, and PyTorch fundamentals.
+            </p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-date">Aug – Dec 2025</div>
+          <div>
+            <div class="entry-title">
+              Student Volunteer
+              <span class="entry-meta">· Centre for Open Distance &amp; eLearning (CoDeL), FUTMinna</span>
+            </div>
+            <p class="entry-body">
+              Co-designed the framework and pedagogical roadmap for the university's distance-learning platform to expand remote course access.
+            </p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-date">Dec 2026 – Present</div>
+          <div>
+            <div class="entry-title">
+              Volunteer
+              <span class="entry-meta">· IEEE FUTMinna Student Branch</span>
+            </div>
+            <p class="entry-body">
+              Support technical workshops and student engineering outreach on campus.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Honors & Scholarships -->
+    <section id="honors">
+      <h2>Selected Honors &amp; Scholarships</h2>
+      <div class="entry-list compact-list">
+
+        <div class="entry">
+          <div class="entry-date">Dec 2026</div>
+          <div class="entry-body" style="margin-top:0;">
+            <strong>Global Nominee, 2026 NASA International Space Apps Challenge</strong> — Selected to advance to global judging with Team Sol Searchers (<em>ARES-MAP</em>) out of 181,835 participants across 593 events worldwide.
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-date">Oct 2026</div>
+          <div class="entry-body" style="margin-top:0;">
+            <strong>PTDF In-Country Undergraduate Scholarship</strong> — Full tuition + ₦1.84M/yr living/IT allowance, ₦800k laptop grant, and ₦200k project grant (₦8.3M+ total value), awarded after topping state selection results.
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-date">Aug 2026</div>
+          <div class="entry-body" style="margin-top:0;">
+            <strong>Jim Ovia Foundation Scholarship</strong> — Renewable national merit tuition award (₦250,000/yr) for academic standing and CGPA.
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-date">2025 – 2026</div>
+          <div class="entry-body" style="margin-top:0;">
+            <strong>Future Tech Award (2026) &amp; Future Leaders Award (2025)</strong> — BIEA International STEM Competition (team entries: <em>Project Itoju</em>, <em>YieldHorizon</em>, and <em>FarmLink</em>).
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-date">2024 – 2026</div>
+          <div class="entry-body" style="margin-top:0;">
+            <strong>Vice-Chancellor's Academic Honour List</strong> — Federal University of Technology, Minna (First Class standing &ge;&nbsp;4.50 across all 4 semesters; CGPA 4.96/5.00).
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>Oluwatobiloba Davies · Minna, Nigeria</span>
+      <div class="footer-links">
+        <a href="mailto:daviestobi3@gmail.com">Email</a>
+        <a href="https://github.com/demnzy" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/oluwatobiloba-davies" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.youtube.com/@buildhubbers" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="./Oluwatobiloba_Davies_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+      </div>
+    </div>
+  </footer>
+
   <script>
-    // ── 1. Interactive Canvas with Distance Circuit Lines & Click Shockwaves
-    const canvas = document.getElementById('canvasBg');
-    const ctx = canvas.getContext('2d');
-    let width, height;
-    let particles = [];
-    let shockwaves = [];
-    let mouse = { x: null, y: null, radius: 160 };
-
-    function resizeCanvas() {
-      width = canvas.width = window.innerWidth;
-      height = canvas.height = window.innerHeight;
-    }
-    window.addEventListener('resize', resizeCanvas);
-    resizeCanvas();
-
-    window.addEventListener('mousemove', e => {
-      mouse.x = e.clientX;
-      mouse.y = e.clientY;
-    });
-
-    window.addEventListener('mouseleave', () => {
-      mouse.x = null;
-      mouse.y = null;
-    });
-
-    // Ambient canvas constellation
-    class Particle {
-      constructor() {
-        this.x = Math.random() * width;
-        this.y = Math.random() * height;
-        this.vx = (Math.random() - 0.5) * 0.3;
-        this.vy = (Math.random() - 0.5) * 0.3;
-        this.radius = Math.random() * 1.5 + 0.8;
-        this.color = 'rgba(148, 163, 184, ';
-        this.baseAlpha = Math.random() * 0.25 + 0.1;
-      }
-
-      update() {
-        this.x += this.vx;
-        this.y += this.vy;
-
-        if (this.x < 0 || this.x > width) this.vx *= -1;
-        if (this.y < 0 || this.y > height) this.vy *= -1;
-
-        // Subtle mouse repulsion
-        if (mouse.x !== null && mouse.y !== null) {
-          let dx = mouse.x - this.x;
-          let dy = mouse.y - this.y;
-          let dist = Math.sqrt(dx * dx + dy * dy);
-          if (dist < mouse.radius) {
-            let force = (mouse.radius - dist) / mouse.radius;
-            this.x -= (dx / dist) * force * 1.2;
-            this.y -= (dy / dist) * force * 1.2;
-          }
-        }
-      }
-
-      draw() {
-        ctx.beginPath();
-        ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-        ctx.fillStyle = this.color + this.baseAlpha + ')';
-        ctx.fill();
-      }
-    }
-
-    const particleCount = Math.min(Math.floor((width * height) / 25000), 40);
-    for (let i = 0; i < particleCount; i++) {
-      particles.push(new Particle());
-    }
-
-    function animateCanvas() {
-      ctx.clearRect(0, 0, width, height);
-
-      // Connect particles with faint architectural lines
-      for (let i = 0; i < particles.length; i++) {
-        for (let j = i + 1; j < particles.length; j++) {
-          let dx = particles[i].x - particles[j].x;
-          let dy = particles[i].y - particles[j].y;
-          let dist = Math.sqrt(dx * dx + dy * dy);
-
-          if (dist < 120) {
-            let alpha = (1 - dist / 120) * 0.12;
-            ctx.strokeStyle = `rgba(148, 163, 184, ${alpha})`;
-            ctx.lineWidth = 0.6;
-            ctx.beginPath();
-            ctx.moveTo(particles[i].x, particles[i].y);
-            ctx.lineTo(particles[j].x, particles[j].y);
-            ctx.stroke();
-          }
-        }
-      }
-
-      particles.forEach(p => {
-        p.update();
-        p.draw();
-      });
-
-      requestAnimationFrame(animateCanvas);
-    }
-    animateCanvas();
-
-    // ── 2. Card Spotlight Radial Coordinates
-    document.querySelectorAll('.spotlight-card').forEach(card => {
-      card.addEventListener('mousemove', e => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
-        card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
-      });
-    });
-
-    // ── 3. Interactive Experience Filter Tabs
-    const filterTabs = document.querySelectorAll('.filter-tab');
-    const expCards = document.querySelectorAll('.exp-card');
-
-    filterTabs.forEach(tab => {
-      tab.addEventListener('click', () => {
-        filterTabs.forEach(t => t.classList.remove('active'));
-        tab.classList.add('active');
-
-        const filter = tab.getAttribute('data-filter');
-        expCards.forEach(card => {
-          if (filter === 'all') {
-            card.classList.remove('hidden');
-          } else {
-            const categories = card.getAttribute('data-category') || '';
-            if (categories.includes(filter)) {
-              card.classList.remove('hidden');
-            } else {
-              card.classList.add('hidden');
-            }
-          }
-        });
-      });
-    });
-
-    // ── 5. Copy Email Utility
-    function copyEmail() {
-      const email = document.getElementById('emailVal').innerText;
-      navigator.clipboard.writeText(email).then(() => {
-        const btn = document.getElementById('copyBtn');
-        const oldText = btn.innerText;
-        btn.innerText = 'Copied!';
-        btn.style.background = '#10b981';
-        btn.style.color = '#ffffff';
-        setTimeout(() => {
-          btn.innerText = oldText;
-          btn.style.background = '';
-          btn.style.color = '';
-        }, 2200);
-      });
-    }
-
-    // ── 6. Mobile Navigation Menu Toggle
-    const menuToggle = document.getElementById('menuToggle');
-    const navLinks = document.querySelector('.nav-links');
-    if (menuToggle && navLinks) {
-      menuToggle.addEventListener('click', () => {
-        navLinks.classList.toggle('open');
-      });
-      navLinks.querySelectorAll('a').forEach(link => {
-        link.addEventListener('click', () => {
-          navLinks.classList.remove('open');
+    const copyBtn = document.getElementById('copyEmailBtn');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        navigator.clipboard.writeText('daviestobi3@gmail.com').then(() => {
+          copyBtn.textContent = '(Copied)';
+          setTimeout(() => { copyBtn.textContent = '(Copy)'; }, 1800);
         });
       });
     }
-
-    // ── 7. Interactive Developer Terminal Drawer with Navigation
-    const openTerminalBtn = document.getElementById('openTerminalBtn');
-    const closeTerminalBtn = document.getElementById('closeTerminalBtn');
-    const terminalDrawer = document.getElementById('terminalDrawer');
-    const terminalInput = document.getElementById('terminalInput');
-    const terminalOutput = document.getElementById('terminalOutput');
-
-    function scrollToSection(id, name) {
-      const el = document.getElementById(id);
-      if (el) {
-        el.scrollIntoView({ behavior: 'smooth' });
-        return `Navigating to <span style="color:var(--gold-light);">#${id}</span> (${name})...`;
-      }
-      return `Section #${id} not found.`;
-    }
-
-    if (openTerminalBtn && terminalDrawer) {
-      openTerminalBtn.addEventListener('click', () => {
-        terminalDrawer.classList.toggle('open');
-        if (terminalDrawer.classList.contains('open')) {
-          terminalInput.focus();
-        }
-      });
-    }
-
-    if (closeTerminalBtn && terminalDrawer) {
-      closeTerminalBtn.addEventListener('click', () => {
-        terminalDrawer.classList.remove('open');
-      });
-    }
-
-    if (terminalInput) {
-      terminalInput.addEventListener('keydown', e => {
-        if (e.key === 'Enter') {
-          const raw = terminalInput.value.trim();
-          const cmd = raw.toLowerCase();
-          terminalInput.value = '';
-
-          const cmdRow = document.createElement('div');
-          cmdRow.innerHTML = `<span style="color:var(--gold);">$</span> ${raw}`;
-          terminalOutput.appendChild(cmdRow);
-
-          const resRow = document.createElement('div');
-          resRow.style.color = '#f0f4fc';
-          resRow.style.marginBottom = '6px';
-
-          // Navigation commands
-          if (cmd === 'about' || cmd === 'goto about' || cmd === 'cd about') {
-            resRow.innerHTML = scrollToSection('about', 'About');
-          } else if (cmd === 'projects' || cmd === 'goto projects' || cmd === 'cd projects' || cmd === 'works') {
-            resRow.innerHTML = scrollToSection('projects', 'Selected Works') + '<br><span style="font-size:0.75rem;">Nu Age: <a href="https://github.com/demnzy/nu-age-frontend" target="_blank" style="color:var(--gold-light); text-decoration:underline;">[Frontend]</a> · <a href="https://github.com/demnzy/nu-age-backend" target="_blank" style="color:var(--gold-light); text-decoration:underline;">[Backend]</a> | KRE8: <a href="https://github.com/demnzy/kre8-frontend" target="_blank" style="color:var(--gold-light); text-decoration:underline;">[Frontend]</a> · <a href="https://github.com/demnzy/kre8-backend" target="_blank" style="color:var(--gold-light); text-decoration:underline;">[Backend]</a></span>';
-          } else if (cmd === 'buildhub' || cmd === 'goto buildhub' || cmd === 'cd buildhub') {
-            resRow.innerHTML = scrollToSection('buildhub', 'BuildHub Initiative') + '<br><span style="font-size:0.75rem;">YouTube: <a href="https://www.youtube.com/@buildhubbers" target="_blank" style="color:var(--gold-light); text-decoration:underline;">youtube.com/@buildhubbers</a></span>';
-          } else if (cmd === 'experience' || cmd === 'goto experience' || cmd === 'cd experience' || cmd === 'career') {
-            resRow.innerHTML = scrollToSection('experience', 'Work Experience');
-          } else if (cmd === 'skills' || cmd === 'goto skills' || cmd === 'cd skills') {
-            resRow.innerHTML = scrollToSection('skills', 'Technical Expertise');
-          } else if (cmd === 'credentials' || cmd === 'goto credentials' || cmd === 'cd credentials' || cmd === 'creds' || cmd === 'honors') {
-            resRow.innerHTML = scrollToSection('credentials', 'Honors & Certifications');
-          } else if (cmd === 'contact' || cmd === 'goto contact' || cmd === 'cd contact') {
-            resRow.innerHTML = scrollToSection('contact', 'Contact & Inquiries');
-          } else {
-            switch (cmd) {
-              case 'help':
-                resRow.innerHTML = `
-                  <strong>Navigation:</strong><br>
-                  &nbsp;&nbsp;<span style="color:var(--gold-light);">about</span> · <span style="color:var(--gold-light);">projects</span> · <span style="color:var(--gold-light);">experience</span> · <span style="color:var(--gold-light);">skills</span> · <span style="color:var(--gold-light);">credentials</span> · <span style="color:var(--gold-light);">contact</span><br>
-                  <strong>Commands:</strong><br>
-                  &nbsp;&nbsp;<span style="color:var(--gold-light);">repos</span> · <span style="color:var(--gold-light);">email</span> · <span style="color:var(--gold-light);">exit</span> · <span style="color:var(--gold-light);">clear</span>
-                `;
-                break;
-              case 'repos':
-              case 'github':
-                resRow.innerHTML = 'GitHub Repositories:<br>• Nu Age Frontend: <a href="https://github.com/demnzy/nu-age-frontend" target="_blank" style="color:var(--gold-light); text-decoration:underline;">github.com/demnzy/nu-age-frontend</a><br>• Nu Age Backend: <a href="https://github.com/demnzy/nu-age-backend" target="_blank" style="color:var(--gold-light); text-decoration:underline;">github.com/demnzy/nu-age-backend</a><br>• KRE8 Frontend: <a href="https://github.com/demnzy/kre8-frontend" target="_blank" style="color:var(--gold-light); text-decoration:underline;">github.com/demnzy/kre8-frontend</a><br>• KRE8 Backend: <a href="https://github.com/demnzy/kre8-backend" target="_blank" style="color:var(--gold-light); text-decoration:underline;">github.com/demnzy/kre8-backend</a><br>• Question Bank Bot v1: <a href="https://github.com/demnzy/question-bank-automation-bot" target="_blank" style="color:var(--gold-light); text-decoration:underline;">github.com/demnzy/question-bank-automation-bot</a><br>• Question Bank Bot v2: <a href="https://github.com/demnzy/question-bank-automation-bot-v2" target="_blank" style="color:var(--gold-light); text-decoration:underline;">github.com/demnzy/question-bank-automation-bot-v2</a><br>• Profile: <a href="https://github.com/demnzy" target="_blank" style="color:var(--gold-light); text-decoration:underline;">github.com/demnzy</a>';
-                break;
-              case 'email':
-                navigator.clipboard.writeText('daviestobi3@gmail.com');
-                resRow.innerHTML = 'Email: <a href="mailto:daviestobi3@gmail.com" style="color:var(--gold-light); text-decoration:underline;">daviestobi3@gmail.com</a> <span style="color:#10b981;">(Copied to clipboard!)</span>';
-                break;
-              case 'exit':
-              case 'close':
-              case 'quit':
-                terminalDrawer.classList.remove('open');
-                resRow.innerText = 'Closing console...';
-                break;
-              case 'clear':
-                terminalOutput.innerHTML = '';
-                return;
-              default:
-                resRow.innerHTML = `Unknown command: '${raw}'. Type <span style="color:var(--gold-light);">help</span> for available commands.`;
-            }
-          }
-
-          terminalOutput.appendChild(resRow);
-          terminalOutput.scrollTop = terminalOutput.scrollHeight;
-        }
-      });
-    }
-
-    // ── 8. Active Navigation Scroll Spy
-    const sections = document.querySelectorAll('section[id]');
-    window.addEventListener('scroll', () => {
-      const scrollY = window.pageYOffset;
-      sections.forEach(current => {
-        const sectionHeight = current.offsetHeight;
-        const sectionTop = current.offsetTop - 120;
-        const sectionId = current.getAttribute('id');
-        const navItem = document.querySelector(`.nav-links a[href*="${sectionId}"]`);
-        if (navItem) {
-          if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
-            navItem.classList.add('active');
-          } else {
-            navItem.classList.remove('active');
-          }
-        }
-      });
-    });
   </script>
+
 </body>
 </html>
